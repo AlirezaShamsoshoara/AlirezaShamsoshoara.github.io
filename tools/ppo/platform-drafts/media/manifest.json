@@ -1,0 +1,54 @@
+{
+ "what": "Media for the Medium and Substack versions of RL From Zero Part 5 (PPO), captured at device scale factor 2 from the post\u2019s own figures.",
+ "files": {
+  "lab.png": {
+   "bytes": 357254,
+   "sha256": "b141494619f53892e7e4a1530b9041af6b63df95aad4ac42c43cac800dcb57e0",
+   "size": [
+    2072,
+    1788
+   ]
+  },
+  "update.gif": {
+   "bytes": 4532480,
+   "sha256": "aeff5948fc551965ae9b4712684f2cc13bf47f346c9867398a6f7467d4c526ff",
+   "size": [
+    1036,
+    974
+   ]
+  },
+  "update.png": {
+   "bytes": 443641,
+   "sha256": "56cd3b9b12199fca5a0974ed40411891625aff098fb0c32c769784ee65968645",
+   "size": [
+    2072,
+    1948
+   ]
+  },
+  "training.png": {
+   "bytes": 344916,
+   "sha256": "fa5325644571af5a8ed8f710d88954c6f482d44d46a68d84099d051514eb342a",
+   "size": [
+    2072,
+    1866
+   ]
+  },
+  "sweep.png": {
+   "bytes": 833595,
+   "sha256": "fed1fc19a3f95377f382344f29d24ca9f4da68b6dd71005ea85a90a8e8657587",
+   "size": [
+    2072,
+    2128
+   ]
+  }
+ },
+ "notes": {
+  "update.gif": "Update 1 of the recorded run, its four passes step by step, opening on their end so a still copy makes sense alone.",
+  "lab.png": "A one-state teaching model, not the recorded run."
+ },
+ "also_used": {
+  "title image": "assets/media/rl/ppo/ppo-hero.png",
+  "training clip": "assets/media/rl/ppo/ppo-training.gif",
+  "real agent": "assets/media/rl/ppo/cartpole-ppo.gif"
+ }
+}
