@@ -1,0 +1,32 @@
+<section class="rlpp-figure rlpp-training" id="ppo-training" data-ppo-training data-src="{{ '/assets/media/rl/ppo/ppo-timeline.json' | relative_url }}" aria-labelledby="ppo-training-title">
+  <header class="rlpp-head">
+    <p class="rlpp-eyebrow">Figure 3 · All 123 updates</p>
+    <h3 id="ppo-training-title">Small steps, and a clip that rarely fires</h3>
+    <p class="rlpp-intro">Every update of the recorded run. After each update the policy was saved and flown, with nothing learning, from the same 20 test starts: once sampling its pushes, once always taking the more likely push. Pick a saved policy and a start to watch it balance.</p>
+  </header>
+  <div class="rlpp-training-grid">
+    <div class="rlpp-panel">
+      <h4>How far each update moved the policy</h4>
+      <svg class="rlpp-chart" viewBox="0 0 640 200" data-kl-chart role="img" aria-label="The KL to the collecting policy after each update, and TRPO's bound from Part 4"></svg>
+      <h4>What the clip did</h4>
+      <p class="rlpp-legend-row" data-share-legend></p>
+      <svg class="rlpp-chart" viewBox="0 0 640 190" data-share-chart role="img" aria-label="The share of samples the clip switched off, and the share that ended outside the band, in each update"></svg>
+      <h4>What the policy scored</h4>
+      <p class="rlpp-legend-row" data-training-legend></p>
+      <svg class="rlpp-chart" viewBox="0 0 640 230" data-return-chart role="img" aria-label="The mean return on 20 test starts after each update, sampled and greedy"></svg>
+      <p class="rlpp-caption" data-training-caption></p>
+    </div>
+    <div class="rlpp-panel rlpp-training-side">
+      <div class="rlpp-slider"><label for="ppo-snapshot">Saved policy</label><input id="ppo-snapshot" type="range" min="0" max="62" step="1" value="19" data-snapshot-slider><output data-snapshot-label></output></div>
+      <div class="rlpp-chips" role="group" aria-label="How the policy pushes" data-mode-chips></div>
+      <p class="rlpp-caption rlpp-start-label">Test start:</p>
+      <div class="rlpp-chips rlpp-starts" role="group" aria-label="Test start" data-start-chips></div>
+      <div class="rlpp-scene-wrap"><div class="rlpp-scene" data-flight-scene><svg viewBox="-270 -125 540 175" role="img" aria-label="The saved policy balancing the selected start"></svg></div></div>
+      <p class="rlpp-big" data-flight-outcome></p>
+      <p class="rlpp-step-copy" data-snapshot-summary></p>
+      <div class="rlpp-controls"><button type="button" data-action="play-training">Play all updates</button></div>
+      <p class="rlpp-export-note" data-export-note hidden></p>
+    </div>
+  </div>
+  <noscript><p class="rlpp-fallback">This figure needs JavaScript. The median update ended 0.0037 from the policy that collected its data, and only 5 of 123 ended above 0.01. The clip switched off a median of 1.4% of the samples per pass. The greedy policy first balanced for 500 steps from all 20 test starts after update 38, though not steadily.</p></noscript>
+</section>
