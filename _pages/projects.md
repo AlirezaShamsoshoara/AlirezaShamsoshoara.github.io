@@ -11,7 +11,7 @@ Paper: [Arxiv](https://arxiv.org/abs/2610.24628)<br/>
 Blog: [Muse Glimmer 1.5](https://research.meta.ai/blog/muse-glimmer-1-5), [Muse Glimmer 1.0](https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model), [Hugging Face](https://huggingface.co/blog/muse-glimmer)<br/>
 Models: [Muse Glimmer 1.5](https://huggingface.co/collections/meta-models/muse-glimmer-15), [Muse Glimmer 1.0](https://huggingface.co/collections/meta-models/muse-glimmer)<br/>
 Docs: [Developer docs](https://dev.meta.ai/docs/muse-glimmer), [Quantization](https://dev.meta.ai/docs/muse-glimmer/quantization), [Getting started](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/main/GETTING_STARTED.md)<br/>
-Code: [muse-inference](https://github.com/meta-models/muse-inference), [TorchTitan PR #4118](https://github.com/pytorch/torchtitan/pull/4118)
+Code: [muse-inference](https://github.com/meta-models/muse-inference)
 
 ### Summary:
 
@@ -61,8 +61,7 @@ Role: OSS contributor for Day-0 support<br/>
 Blog: [Build with Muse Spark Open](https://dev.meta.ai/resources/blog/build-with-muse-spark-open) (co-author)<br/>
 Announcement: [Meta AI Research](https://research.meta.ai/blog/muse-spark-open), [PyTorch](https://pytorch.org/blog/muse-spark-open/)<br/>
 Models: [Hugging Face collection](https://huggingface.co/collections/meta-models/muse-spark-open)<br/>
-Docs: [Developer docs](https://dev.meta.ai/docs/muse-spark-open)<br/>
-Code: [TorchTitan PR #5431](https://github.com/pytorch/torchtitan/pull/5431), [TorchTitan issue #6038](https://github.com/pytorch/torchtitan/issues/6038)
+Docs: [Developer docs](https://dev.meta.ai/docs/muse-spark-open)
 
 ### Summary:
 
