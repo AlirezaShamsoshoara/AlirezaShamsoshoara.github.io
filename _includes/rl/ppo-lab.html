@@ -1,0 +1,26 @@
+<section class="rlpp-figure rlpp-lab" id="ppo-lab" data-ppo-lab aria-labelledby="ppo-lab-title">
+  <header class="rlpp-head">
+    <p class="rlpp-eyebrow">Figure 1 · The clip lab</p>
+    <h3 id="ppo-lab-title">Plain gradient steps or clipped ones, on a single state</h3>
+    <p class="rlpp-intro">One state and CartPole's two pushes: pushing right is the better choice here, with an advantage of +1, and pushing left the worse, with −1. Each pass is one gradient step on the same batch, weighted by how often the starting policy chose each push. Pick a starting policy, a clip, the number of passes and a step size, and see where each version stops.</p>
+  </header>
+  <div class="rlpp-lab-controls">
+    <div class="rlpp-chips" role="group" aria-label="Starting policy" data-lab-start></div>
+    <div class="rlpp-chips" role="group" aria-label="Clip" data-lab-clip></div>
+    <div class="rlpp-chips" role="group" aria-label="Number of passes" data-lab-passes></div>
+    <div class="rlpp-chips" role="group" aria-label="Step size" data-lab-rate></div>
+  </div>
+  <div class="rlpp-lab-grid">
+    <div class="rlpp-panel">
+      <p class="rlpp-legend-row" data-lab-legend></p>
+      <svg class="rlpp-chart" viewBox="0 0 560 330" data-lab-chart role="img" aria-label="The probability of pushing right after each pass, with plain and clipped steps, and where each push stops"></svg>
+      <p class="rlpp-caption">Filled blue dots: at least one push is still on. Hollow dots: the clip has switched both pushes off. The green lines are where the right push and the left push stop: a ratio of 1 + ε for the right push and 1 − ε for the left one.</p>
+    </div>
+    <div class="rlpp-panel rlpp-lab-side">
+      <p class="rlpp-big" data-lab-headline></p>
+      <div class="rlpp-table-wrap" data-lab-table></div>
+      <p class="rlpp-step-copy" data-lab-copy></p>
+    </div>
+  </div>
+  <noscript><p class="rlpp-fallback">This lab needs JavaScript. From an uncertain policy, with a step size of 0.25 and 10 passes, plain gradient steps raise the probability of pushing right to 0.757, a KL of 0.154. With a clip of 0.2, both pushes switch off after 4 passes, at 0.621 and a KL of 0.030.</p></noscript>
+</section>
