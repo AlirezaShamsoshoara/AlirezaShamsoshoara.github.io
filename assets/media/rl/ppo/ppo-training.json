@@ -1,0 +1,87 @@
+{
+ "what": "Figure 3 of the PPO post: three real flights of saved policies from test start 1.",
+ "interpretation": "Flights of per-update snapshots of the recorded run on a fixed test start; one start per segment, so a demonstration, not an evaluation statistic.",
+ "frames": 289,
+ "duration_ms": 16240,
+ "capture": {
+  "device_scale_factor": 2,
+  "viewport_css_px": [
+   1280,
+   1000
+  ],
+  "frame_px": [
+   824,
+   852
+  ]
+ },
+ "gif": {
+  "path": "assets/media/rl/ppo/ppo-training.gif",
+  "bytes": 5300897,
+  "sha256": "3d30607edbe563e8f177d69d8bde6fa74c5e8e8a01d861f4ad0024ada5855508",
+  "size": [
+   412,
+   426
+  ],
+  "scale_from_capture": 0.5
+ },
+ "webm": {
+  "path": "assets/media/rl/ppo/ppo-training.webm",
+  "bytes": 515182,
+  "sha256": "22171672b658452ab5bedd785f17830dbcc43f3dbb4b228c3d1ec75ba04da34c",
+  "codec": "vp9",
+  "size": [
+   824,
+   852
+  ],
+  "pix_fmt": "yuv420p",
+  "color_range": "tv",
+  "color_space": "bt709",
+  "duration_s": 16.24
+ },
+ "mp4": {
+  "path": "assets/media/rl/ppo/ppo-training.mp4",
+  "bytes": 450013,
+  "sha256": "a60029c3428ea0e658df02935163cf3033b55046693310730404aca4f35cf721",
+  "codec": "h264",
+  "size": [
+   824,
+   852
+  ],
+  "pix_fmt": "yuv420p",
+  "color_range": "tv",
+  "color_space": "bt709",
+  "duration_s": 16.24
+ },
+ "poster": {
+  "path": "assets/media/rl/ppo/ppo-training.png",
+  "bytes": 352344,
+  "sha256": "dd6df55faca0cc09803376af39993fe4f112d5e8ca59e3abd99e274776929985",
+  "size": [
+   2072,
+   1866
+  ]
+ },
+ "flights": [
+  {
+   "position": 0,
+   "mode": "sampled",
+   "start": 1,
+   "stored_positions": 37,
+   "note": "Before training, sampled pushes: the pole falls"
+  },
+  {
+   "position": 19,
+   "mode": "greedy",
+   "start": 1,
+   "stored_positions": 251,
+   "note": "After update 38, greedy: 500 steps from every test start"
+  },
+  {
+   "position": 62,
+   "mode": "sampled",
+   "start": 1,
+   "stored_positions": 251,
+   "note": "After the last update, sampled pushes"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "what": "The committed RL-from-zero PPO CartPole GIF, copied byte for byte, and its first frame as a still.",
+ "source": {
+  "repository": "https://github.com/AlirezaShamsoshoara/RL-from-zero",
+  "revision": "8b06b9000bf0e30a14da4093316b8c66f7939221",
+  "path": "PPO/assets/ppo_cartpole.gif",
+  "checkpoint": "PPO/checkpoints_tuned/best.pt (not committed)"
+ },
+ "files": {
+  "gif": {
+   "path": "assets/media/rl/ppo/cartpole-ppo.gif",
+   "bytes": 318147,
+   "sha256": "3314fcdbc2962fd4f5fc069599fb8d289f2e7bc42fc84fa9f90b3f1a6e927f3c",
+   "size": [
+    600,
+    400
+   ]
+  },
+  "still": {
+   "path": "assets/media/rl/ppo/cartpole-ppo.png",
+   "bytes": 1839,
+   "sha256": "af46d199334e84e8ee5274ee4b826f830fa90e8974722bb25085505300254bbd"
+  }
+ },
+ "checkpoint": {
+  "update": 109,
+  "step": 223232,
+  "training_window_return": 500.0,
+  "note": "The repository checkpoint was trained earlier with the same code, config and seed; best.pt of the run recorded for the post has identical weights."
+ },
+ "gif_selection": {
+  "tool": "PPO/utils/make_gif.py with its defaults",
+  "seeds": [
+   3000,
+   3007
+  ],
+  "episodes": 8,
+  "kept": 3,
+  "policy": "greedy",
+  "returns": [
+   500.0,
+   500.0,
+   500.0,
+   500.0,
+   500.0,
+   500.0,
+   500.0,
+   500.0
+  ],
+  "reproduced": "Running the tool on the recorded best.pt reproduces the committed GIF byte for byte."
+ },
+ "unfiltered_evaluation": {
+  "greedy": {
+   "seeds_1000_1099": {
+    "mean_return": 500.0,
+    "episodes_reaching_500": 100
+   },
+   "seeds_2000_2099": {
+    "mean_return": 500.0,
+    "episodes_reaching_500": 100
+   }
+  },
+  "sampled": {
+   "seeds_1000_1099": {
+    "mean_return": 490.92,
+    "std_return": 40.88,
+    "episodes_reaching_500": 95
+   },
+   "seeds_2000_2099": {
+    "mean_return": 482.29,
+    "std_return": 79.0,
+    "episodes_reaching_500": 95
+   }
+  }
+ }
+}
