@@ -22,18 +22,18 @@ In this section, I share outcomes, results, and lessons learned from open-source
 I read AI and ML research papers daily and post concise summaries here. Each entry covers the key contributions, methods, and takeaways from recent papers across topics like deep learning, reinforcement learning, NLP, computer vision, and more.
 
 <!-- LATEST_PAPERS_START -->
-**Latest — November 25, 2026**
+**Latest — November 26, 2026**
 
-1. **Antom 3-in-1 Transformer** — Unifies sequence, tabular, and graph learning in a payment-risk foundation model tested in production. [arxiv.org/abs/2611.25403](https://arxiv.org/abs/2611.25403)
-2. **Verifiable Beliefs** — Rewards agents for gathering evidence until they can justify an answer, reducing premature decisions. [arxiv.org/abs/2611.32884](https://arxiv.org/abs/2611.32884)
-3. **Loom Attention** — Lets attention heads reuse earlier head outputs to build more compute-efficient Transformer circuits. [arxiv.org/abs/2611.30634](https://arxiv.org/abs/2611.30634)
-4. **NightWatch** — Keeps computer-use agents aware of interface changes between model calls through a lightweight watcher. [arxiv.org/abs/2611.28947](https://arxiv.org/abs/2611.28947)
-5. **Nemotron-Labs-VisualCreation** — Connects raster generation and editable programs through a shared visual-feedback workflow. [arxiv.org/abs/2611.31358](https://arxiv.org/abs/2611.31358)
-6. **ACAP** — Coordinates persistent coding agents across robot control groups to reduce execution time on real hardware. [arxiv.org/abs/2611.31205](https://arxiv.org/abs/2611.31205)
-7. **CUA-SEE** — Evolves computer-use tasks and executable verifiers as agent capabilities grow beyond static benchmarks. [arxiv.org/abs/2611.30962](https://arxiv.org/abs/2611.30962)
-8. **S-Mind** — Builds multi-view geometry into compact spatial tokens for faster, more coherent 3D reasoning. [arxiv.org/abs/2611.28649](https://arxiv.org/abs/2611.28649)
-9. **LingSante MedGuard** — Distills medical guardrail expertise into compact models for risk and hallucination detection. [arxiv.org/abs/2611.25509](https://arxiv.org/abs/2611.25509)
-10. **PartAgent** — Combines 2D and 3D experts with iterative verification to refine semantic object-part segmentation. [arxiv.org/abs/2611.32554](https://arxiv.org/abs/2611.32554)
+1. **Real2SimLab** — Standardizes evaluation and training infrastructure for coding agents that turn real benchmarks into simulations. [arxiv.org/abs/2611.34849](https://arxiv.org/abs/2611.34849)
+2. **Sage-Med** — Scales medical multimodal training while exposing the clinical reasoning gaps that remain. [arxiv.org/abs/2611.34575](https://arxiv.org/abs/2611.34575)
+3. **Mixture-of-Loops Transformer** — Reuses selected key-value memories to make repeated Transformer computation more efficient. [arxiv.org/abs/2611.34923](https://arxiv.org/abs/2611.34923)
+4. **VibeVideoAgent** — Gives coding agents audiovisual feedback to fix video quality issues that executable code alone cannot catch. [arxiv.org/abs/2611.34237](https://arxiv.org/abs/2611.34237)
+5. **DyLoMo-DiT** — Combines shared loops and sparse experts to allocate diffusion compute where it matters. [arxiv.org/abs/2611.30844](https://arxiv.org/abs/2611.30844)
+6. **PyRUA-Dex** — Uses coding agents to learn two-handed dexterous manipulation programs without demonstrations. [arxiv.org/abs/2611.33144](https://arxiv.org/abs/2611.33144)
+7. **Image-to-Video Transfer** — Expands video editing capabilities through image-only training while preserving temporal consistency. [arxiv.org/abs/2611.34941](https://arxiv.org/abs/2611.34941)
+8. **DocSEAM** — Shares neighboring-page context without adding visual tokens to improve multi-page document understanding. [arxiv.org/abs/2611.34420](https://arxiv.org/abs/2611.34420)
+9. **Integral** — Reuses pretrained visual representations to unite image understanding and generation. [arxiv.org/abs/2611.31237](https://arxiv.org/abs/2611.31237)
+10. **HOG-WAM** — Improves robot visual robustness with structural training supervision that adds no inference-time modules. [arxiv.org/abs/2611.34811](https://arxiv.org/abs/2611.34811)
 <!-- LATEST_PAPERS_END -->
 
 [Browse all paper summaries &rarr;](/blog/ai-papers/)
