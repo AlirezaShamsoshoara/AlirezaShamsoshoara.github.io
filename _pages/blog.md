@@ -22,18 +22,18 @@ In this section, I share outcomes, results, and lessons learned from open-source
 I read AI and ML research papers daily and post concise summaries here. Each entry covers the key contributions, methods, and takeaways from recent papers across topics like deep learning, reinforcement learning, NLP, computer vision, and more.
 
 <!-- LATEST_PAPERS_START -->
-**Latest — November 29, 2026**
+**Latest — November 30, 2026**
 
-1. **CARE-3D** — Uses counterfactual evidence to train 3D reasoning agents whose answers better match what they actually observe. [arxiv.org/abs/2611.29969](https://arxiv.org/abs/2611.29969)
-2. **SOLVE** — Makes robot control cheaper by asking a multimodal LLM for sparse keyposes rather than dense action sequences. [arxiv.org/abs/2611.34750](https://arxiv.org/abs/2611.34750)
-3. **InitFree-SfM** — Combines learned geometry with joint refinement to reconstruct scenes without an initial global camera estimate. [arxiv.org/abs/2611.31516](https://arxiv.org/abs/2611.31516)
-4. **Who Makes the Decision?** — Shows how deterministic overrides can drive an agent pipeline while the LLM supplies misleading explanations. [arxiv.org/abs/2611.29829](https://arxiv.org/abs/2611.29829)
-5. **Tabular Financial Proximity** — Tests whether frozen tabular-model features capture economic relationships beyond their usual prediction role. [arxiv.org/abs/2611.31491](https://arxiv.org/abs/2611.31491)
-6. **SimPWM** — Uses counterfactual simulator states to reveal when realistic robot videos fail to reflect the underlying world. [arxiv.org/abs/2611.32786](https://arxiv.org/abs/2611.32786)
-7. **GOLD-SLAM** — Combines panoramic Gaussian mapping with LiDAR depth and measures the quality trade-off of embedded deployment. [arxiv.org/abs/2611.32335](https://arxiv.org/abs/2611.32335)
-8. **MEMO** — Turns synchronized multi-camera video into frame-by-frame meshes that recover dynamic scene geometry, not just appearance. [arxiv.org/abs/2611.34939](https://arxiv.org/abs/2611.34939)
-9. **Rank-23 Matrix Schemes** — Expands the known diversity of efficient 3×3 matrix-multiplication algorithms with a large released dataset. [arxiv.org/abs/2611.31155](https://arxiv.org/abs/2611.31155)
-10. **REINFORCE Look Back** — Uses counterfactual trajectories to separate action effects from environmental luck and improve policy learning. [arxiv.org/abs/2611.29259](https://arxiv.org/abs/2611.29259)
+1. **EponaX** — Connects large-scale world-action training to onboard driving tests while keeping deployment focused on trajectory planning. [arxiv.org/abs/2611.35081](https://arxiv.org/abs/2611.35081)
+2. **BaseRSI** — Moves gains from improved prompts and tools into a vision-language model's weights without conventional retraining. [arxiv.org/abs/2611.24578](https://arxiv.org/abs/2611.24578)
+3. **LongWM-Bench** — Tests whether interactive world models retain memory and causal coherence beyond short visual demonstrations. [arxiv.org/abs/2611.36088](https://arxiv.org/abs/2611.36088)
+4. **CameraLogBench** — Exposes the gap between recognizing camera brands and actually measuring a video's photometric characteristics. [arxiv.org/abs/2611.32172](https://arxiv.org/abs/2611.32172)
+5. **LightDecision-1** — Scores natural-language choices in one pass to make multimodal decisions faster and better calibrated. [arxiv.org/abs/2611.37375](https://arxiv.org/abs/2611.37375)
+6. **Maco-RL** — Balances mixed-task reinforcement learning to broaden agent capabilities without separate training runs for every task. [arxiv.org/abs/2611.34703](https://arxiv.org/abs/2611.34703)
+7. **Privileged Distillation** — Shows why giving a teacher gold evidence can weaken supervision when it scores the student's own sampled answers. [arxiv.org/abs/2611.36826](https://arxiv.org/abs/2611.36826)
+8. **WISER-RL** — Combines assisted practice and wake-sleep learning to turn a single demonstration into autonomous robot control. [arxiv.org/abs/2611.34043](https://arxiv.org/abs/2611.34043)
+9. **SuperNav-1.5** — Gives navigation agents reusable spatial memory for efficient routes and relocalization across sessions. [arxiv.org/abs/2611.29912](https://arxiv.org/abs/2611.29912)
+10. **REE** — Evaluates research agents on sustained, open-ended scientific improvement rather than short question-answering tests. [arxiv.org/abs/2611.34646](https://arxiv.org/abs/2611.34646)
 <!-- LATEST_PAPERS_END -->
 
 [Browse all paper summaries &rarr;](/blog/ai-papers/)
