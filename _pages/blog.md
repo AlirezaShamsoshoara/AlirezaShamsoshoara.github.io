@@ -22,18 +22,18 @@ In this section, I share outcomes, results, and lessons learned from open-source
 I read AI and ML research papers daily and post concise summaries here. Each entry covers the key contributions, methods, and takeaways from recent papers across topics like deep learning, reinforcement learning, NLP, computer vision, and more.
 
 <!-- LATEST_PAPERS_START -->
-**Latest — November 30, 2026**
+**Latest — December 1, 2026**
 
-1. **EponaX** — Connects large-scale world-action training to onboard driving tests while keeping deployment focused on trajectory planning. [arxiv.org/abs/2611.35081](https://arxiv.org/abs/2611.35081)
-2. **BaseRSI** — Moves gains from improved prompts and tools into a vision-language model's weights without conventional retraining. [arxiv.org/abs/2611.24578](https://arxiv.org/abs/2611.24578)
-3. **LongWM-Bench** — Tests whether interactive world models retain memory and causal coherence beyond short visual demonstrations. [arxiv.org/abs/2611.36088](https://arxiv.org/abs/2611.36088)
-4. **CameraLogBench** — Exposes the gap between recognizing camera brands and actually measuring a video's photometric characteristics. [arxiv.org/abs/2611.32172](https://arxiv.org/abs/2611.32172)
-5. **LightDecision-1** — Scores natural-language choices in one pass to make multimodal decisions faster and better calibrated. [arxiv.org/abs/2611.37375](https://arxiv.org/abs/2611.37375)
-6. **Maco-RL** — Balances mixed-task reinforcement learning to broaden agent capabilities without separate training runs for every task. [arxiv.org/abs/2611.34703](https://arxiv.org/abs/2611.34703)
-7. **Privileged Distillation** — Shows why giving a teacher gold evidence can weaken supervision when it scores the student's own sampled answers. [arxiv.org/abs/2611.36826](https://arxiv.org/abs/2611.36826)
-8. **WISER-RL** — Combines assisted practice and wake-sleep learning to turn a single demonstration into autonomous robot control. [arxiv.org/abs/2611.34043](https://arxiv.org/abs/2611.34043)
-9. **SuperNav-1.5** — Gives navigation agents reusable spatial memory for efficient routes and relocalization across sessions. [arxiv.org/abs/2611.29912](https://arxiv.org/abs/2611.29912)
-10. **REE** — Evaluates research agents on sustained, open-ended scientific improvement rather than short question-answering tests. [arxiv.org/abs/2611.34646](https://arxiv.org/abs/2611.34646)
+1. **AAAWorld** — Tests whether generated games satisfy real players, showing why human feedback matters beyond runnable code. [arxiv.org/abs/2611.38800](https://arxiv.org/abs/2611.38800)
+2. **EmbodiedExploreGym** — Challenges multimodal agents to sustain exploration, interaction, and memory across complex embodied tasks. [arxiv.org/abs/2611.36464](https://arxiv.org/abs/2611.36464)
+3. **Skill-Venus** — Retrieves executable skills as an agent's needs evolve, improving task outcomes with fewer searches. [arxiv.org/abs/2611.38132](https://arxiv.org/abs/2611.38132)
+4. **Temporal Grounding** — Shows that locating video evidence helps reasoning only when the model actually relies on it. [arxiv.org/abs/2611.37452](https://arxiv.org/abs/2611.37452)
+5. **MarrBench** — Exposes the gap between broad visual recognition and precise image delineation without external vision tools. [arxiv.org/abs/2611.38006](https://arxiv.org/abs/2611.38006)
+6. **Eidetic Code World Model** — Gives generated worlds persistent appearance memory so revisiting a location preserves its visual details. [arxiv.org/abs/2611.28878](https://arxiv.org/abs/2611.28878)
+7. **DriveStreamBench** — Finds substantial gaps in models' ability to watch driving video and alert users when specified conditions occur. [arxiv.org/abs/2611.40972](https://arxiv.org/abs/2611.40972)
+8. **Semantic Forcing** — Couples semantic planning with persistent memory to keep streaming video generation aligned with successive user instructions. [arxiv.org/abs/2611.41909](https://arxiv.org/abs/2611.41909)
+9. **Mundo** — Makes world models customizable through editable scene programs that expose object layout and physical properties. [arxiv.org/abs/2611.37932](https://arxiv.org/abs/2611.37932)
+10. **Memory Transformer** — Scales visual memory independently of model size while keeping recurrent state compact and inference fast. [arxiv.org/abs/2611.37432](https://arxiv.org/abs/2611.37432)
 <!-- LATEST_PAPERS_END -->
 
 [Browse all paper summaries &rarr;](/blog/ai-papers/)
