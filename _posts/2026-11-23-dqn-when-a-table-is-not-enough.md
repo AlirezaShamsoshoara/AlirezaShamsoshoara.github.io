@@ -34,6 +34,9 @@ footer_part_label: "Part 02 of RL From Zero"
 previous_part:
   url: /blog/rl-from-zero/q-learning/
   title: "Q-learning: watch a table learn"
+next_part:
+  url: /blog/rl-from-zero/a3c/
+  title: "A3C: from scoring actions to choosing them"
 next_teaser: "Next: what if the agent learned how to act directly, instead of scoring every action?"
 ---
 

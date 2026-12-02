@@ -1,0 +1,37 @@
+<section class="rla3-figure rla3-training" id="a3c-training" data-a3c-training data-src="{{ '/assets/media/rl/a3c/a3c-checkpoints.json' | relative_url }}" aria-labelledby="a3c-training-title">
+  <header class="rla3-head">
+    <p class="rla3-eyebrow">Figure 4 · Training, checkpoint by checkpoint</p>
+    <h3 id="a3c-training-title">The same 10 starts, flown by every saved checkpoint</h3>
+    <p class="rla3-intro">The recorded run saved a checkpoint every 10,000 steps (the recipe saves every 50,000). Each one flies the same 10 test starts greedily, always taking its most likely action. Nothing learns while it flies. Returns are LunarLander's native, unscaled scores.</p>
+  </header>
+  <div class="rla3-slider">
+    <label for="a3c-training-step">Checkpoint</label>
+    <input type="range" id="a3c-training-step" min="0" max="49" step="1" value="0" data-training-slider>
+    <output for="a3c-training-step" data-training-label></output>
+  </div>
+  <div class="rla3-training-grid">
+    <div class="rla3-panel">
+      <div class="rla3-scene" data-training-scene>
+        <svg viewBox="-20 -70 640 470" role="img" aria-label="The selected checkpoint landing from the selected start"></svg>
+      </div>
+      <p class="rla3-caption rla3-start-label">Test start:</p>
+      <div class="rla3-chips rla3-starts" role="group" aria-label="Test start" data-training-starts></div>
+    </div>
+    <div class="rla3-panel rla3-training-side">
+      <p class="rla3-big" data-training-outcome></p>
+      <div class="rla3-tally" data-training-tally></div>
+      <p class="rla3-step-copy" data-training-summary></p>
+      <h4>Action probabilities at this start</h4>
+      <div class="rla3-probs" data-training-probs></div>
+    </div>
+    <div class="rla3-panel rla3-span">
+      <svg class="rla3-curve" viewBox="0 0 960 170" data-training-curve role="img" aria-label="Training returns and greedy test results by checkpoint"></svg>
+      <p class="rla3-caption">Horizontal axis: training steps. Line: average native return of the previous 100 training episodes, flown with the sampled policy. Dots: the greedy mean return over the 10 test starts at each checkpoint. The ochre line marks the checkpoint shown.</p>
+    </div>
+  </div>
+  <div class="rla3-controls">
+    <button type="button" data-action="play-training">Play training</button>
+    <button type="button" data-action="drive">Fly again</button>
+  </div>
+  <noscript><p class="rla3-fallback">This figure needs JavaScript to load the saved checkpoints.</p></noscript>
+</section>

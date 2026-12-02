@@ -1,0 +1,156 @@
+{
+ "what": "Figure 2 of the A3C post: four recorded updates shown phase by phase.",
+ "interpretation": "Edited highlights of 4 of 25,786 recorded updates. Every value comes from the training run; the other updates are in the recording, not simulated.",
+ "frames": 15,
+ "duration_ms": 52200,
+ "capture": {
+  "device_scale_factor": 2,
+  "viewport_css_px": [
+   1280,
+   1000
+  ],
+  "frame_px": [
+   2072,
+   1654
+  ]
+ },
+ "gif": {
+  "path": "assets/media/rl/a3c/a3c-update.gif",
+  "bytes": 1180588,
+  "sha256": "f906d0bbb027efb51bc10527a129a6542486ec4531c41e57056427e996855d6a",
+  "size": [
+   1036,
+   827
+  ],
+  "scale_from_capture": 0.5
+ },
+ "webm": {
+  "path": "assets/media/rl/a3c/a3c-update.webm",
+  "bytes": 4061160,
+  "sha256": "7e077c7d6454256661d015d752bc2dda0b9d5216a263a7f3c46e8005b6718270",
+  "codec": "vp9",
+  "size": [
+   2072,
+   1654
+  ],
+  "pix_fmt": "yuv420p",
+  "color_range": "tv",
+  "color_space": "bt709",
+  "duration_s": 52.2
+ },
+ "mp4": {
+  "path": "assets/media/rl/a3c/a3c-update.mp4",
+  "bytes": 3314209,
+  "sha256": "a09688924243e49821b3566711ae7ed1c6db5def64b2c2cc7853a26dff7acbb4",
+  "codec": "h264",
+  "size": [
+   2072,
+   1654
+  ],
+  "pix_fmt": "yuv420p",
+  "color_range": "tv",
+  "color_space": "bt709",
+  "duration_s": 52.2
+ },
+ "poster": {
+  "path": "assets/media/rl/a3c/a3c-update.png",
+  "bytes": 251216,
+  "sha256": "782074ce21b1d9193d09b6282b1775fe783ddcb7160b8f94d3992090e329d376",
+  "size": [
+   2072,
+   1560
+  ]
+ },
+ "schedule": [
+  {
+   "update": 1,
+   "key": "first-update",
+   "phase": 1,
+   "hold_ms": 3200
+  },
+  {
+   "update": 1,
+   "key": "first-update",
+   "phase": 2,
+   "hold_ms": 3000
+  },
+  {
+   "update": 1,
+   "key": "first-update",
+   "phase": 3,
+   "hold_ms": 3400
+  },
+  {
+   "update": 1,
+   "key": "first-update",
+   "phase": 4,
+   "hold_ms": 3200
+  },
+  {
+   "update": 1,
+   "key": "first-update",
+   "phase": 5,
+   "hold_ms": 3200
+  },
+  {
+   "update": 1,
+   "key": "first-update",
+   "phase": 6,
+   "hold_ms": 4400
+  },
+  {
+   "update": 18,
+   "key": "first-crash",
+   "phase": 1,
+   "hold_ms": 3000
+  },
+  {
+   "update": 18,
+   "key": "first-crash",
+   "phase": 2,
+   "hold_ms": 3000
+  },
+  {
+   "update": 18,
+   "key": "first-crash",
+   "phase": 3,
+   "hold_ms": 4000
+  },
+  {
+   "update": 18,
+   "key": "first-crash",
+   "phase": 6,
+   "hold_ms": 3600
+  },
+  {
+   "update": 9872,
+   "key": "first-pad-landing",
+   "phase": 1,
+   "hold_ms": 3000
+  },
+  {
+   "update": 9872,
+   "key": "first-pad-landing",
+   "phase": 3,
+   "hold_ms": 3400
+  },
+  {
+   "update": 9872,
+   "key": "first-pad-landing",
+   "phase": 6,
+   "hold_ms": 4400
+  },
+  {
+   "update": 14524,
+   "key": "late-crash",
+   "phase": 1,
+   "hold_ms": 3000
+  },
+  {
+   "update": 14524,
+   "key": "late-crash",
+   "phase": 6,
+   "hold_ms": 4400
+  }
+ ]
+}

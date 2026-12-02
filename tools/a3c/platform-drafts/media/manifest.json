@@ -1,0 +1,58 @@
+{
+ "what": "Media for the Medium and Substack versions of RL From Zero Part 3 (A3C), captured at device scale factor 2 from the post\u2019s own figures.",
+ "files": {
+  "first-update.gif": {
+   "size": [
+    1036,
+    804
+   ],
+   "frames": 7,
+   "duration_ms": 21800,
+   "phase_heights_css_px": {
+    "5": 779,
+    "0": 801,
+    "1": 779,
+    "2": 779,
+    "3": 801,
+    "4": 779
+   },
+   "source": "Figure 2, update 1 of the recorded run: the effect first, then its six phases",
+   "interpretation": "One recorded update, not an animation of training. The first frame is the effect, so a still copy makes sense alone.",
+   "bytes": 526245,
+   "sha256": "51823b7c5eb64f6608cc3a49bdb2b31ceba0fbf7d42cc93ed7bd4f7e870ffebd"
+  },
+  "first-update.png": {
+   "size": [
+    2072,
+    1560
+   ],
+   "source": "the effect phase (the GIF\u2019s first frame) at its natural height and 2x",
+   "bytes": 240307,
+   "sha256": "7563206337faeef81ac5b86c61cf68cbf83cda0770606511357778c415ce7991"
+  },
+  "lab.png": {
+   "size": [
+    2072,
+    1350
+   ],
+   "source": "Figure 1 with the learned baseline, small steps and no entropy bonus, seed 3",
+   "interpretation": "A browser model on a one-situation problem with three choices, not LunarLander.",
+   "bytes": 395038,
+   "sha256": "c1d91a7935d5d5cf89155b3592eb5da84b6e0bf2fc3f335f65ef8bde06b9e279"
+  },
+  "async.png": {
+   "size": [
+    2072,
+    2996
+   ],
+   "source": "Figure 3: pushes in the first 60 updates, the four workers at update 12,893, staleness over all 25,786 updates, and three same-seed runs",
+   "bytes": 441894,
+   "sha256": "88fefeae351887e055f7584c875b4d85954a10342b9b98cbb02f9099286c9bda"
+  }
+ },
+ "also_used": {
+  "title image": "assets/media/rl/a3c/a3c-hero.png",
+  "training clip": "assets/media/rl/a3c/a3c-training.gif (and .png, its first frame)",
+  "real agent": "assets/media/rl/a3c/lunarlander-a3c.gif (and .png)"
+ }
+}

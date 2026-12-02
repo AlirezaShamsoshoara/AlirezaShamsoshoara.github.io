@@ -1,0 +1,159 @@
+/* RL From Zero, Part 3 (A3C): figure styles. Shared article chrome lives in article.css. */
+.rla3-figure { margin: 2.5rem 0; background: #fff; color: #1d2733; border: 1px solid #cdd4dc; border-radius: 5px; padding: 1.4rem; line-height: 1.55; font-size: 16px; isolation: isolate; }
+.rla3-figure *, .rla3-figure *::before, .rla3-figure *::after { box-sizing: border-box; }
+.rla3-figure table { display: table; border: 0; border-collapse: collapse; font-family: inherit; }
+.rla3-figure thead { background: none; border-bottom: 0; }
+.rla3-figure th { background: none; }
+.rla3-figure h3, .rla3-figure h4 { color: #1d2733; margin: 0; line-height: 1.35; font-family: inherit; border: 0; }
+.rla3-figure h3 { font-size: 1.4rem; font-weight: 650; margin-top: .35rem; }
+.rla3-figure h4 { font-size: .94rem; font-weight: 650; margin: .2rem 0 .45rem; }
+.rla3-figure p { color: #414d5a; margin: .55rem 0 0; }
+.rla3-eyebrow { font-size: .73rem !important; color: #56616e !important; font-weight: 500; margin: 0 !important; }
+.rla3-intro { max-width: 860px; font-size: .88rem !important; margin-bottom: 1rem !important; }
+
+.rla3-chips { display: flex; flex-wrap: wrap; gap: .45rem; margin: .25rem 0 0; }
+.rla3-figure button { font: inherit; font-size: .8rem; font-weight: 600; line-height: 1.35; min-height: 40px; border: 1px solid #b7c1cc; background: #fff; color: #253341; border-radius: 4px; padding: .5rem .75rem; cursor: pointer; box-shadow: none; text-transform: none; letter-spacing: 0; }
+.rla3-figure button:hover:not(:disabled) { background: #f3f6fa; }
+.rla3-figure button[aria-pressed="true"] { border-color: #2356a8; background: #eef3fb; color: #173f78; }
+.rla3-figure button:disabled { opacity: .5; cursor: not-allowed; }
+.rla3-figure button:focus-visible, .rla3-figure input:focus-visible { outline: 3px solid #9e761f; outline-offset: 3px; }
+.rla3-chips button small { display: block; font-weight: 500; color: #56616e; font-size: .7rem; }
+.rla3-chip-note { font-size: .84rem !important; margin: .7rem 0 0 !important; min-height: 1.3em; }
+
+.rla3-panel { border: 1px solid #dce1e7; border-radius: 4px; padding: .9rem; background: #fff; min-width: 0; }
+.rla3-update-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 1rem; margin-top: 1rem; align-items: start; }
+.rla3-lab-grid { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 1rem; margin-top: 1rem; align-items: start; }
+.rla3-async-grid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 1rem; margin: 1rem 0; align-items: start; }
+.rla3-lab-controls { display: grid; gap: .5rem; margin-top: .2rem; }
+.rla3-scene { position: relative; width: 100%; aspect-ratio: 640 / 470; border: 1px solid #e4e8ed; border-radius: 3px; background: #fff; }
+.rla3-scene svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.rla3-strip svg { display: block; width: 100%; height: auto; margin-top: .5rem; }
+.rla3-caption { font-size: .76rem !important; line-height: 1.6; color: #56616e !important; margin-top: .5rem !important; }
+.rla3-workers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; margin-top: .5rem; }
+.rla3-worker { border: 1px solid #e4e8ed; border-radius: 3px; padding: .35rem .45rem .45rem; }
+.rla3-worker svg { display: block; width: 100%; height: auto; }
+.rla3-worker p { font-size: .74rem !important; margin: .25rem 0 0 !important; color: #414d5a !important; font-variant-numeric: tabular-nums; }
+.rla3-tally { display: flex; flex-wrap: wrap; gap: .3rem; margin: .3rem 0 .5rem; }
+.rla3-tally span { display: inline-flex; align-items: center; gap: .3rem; font-size: .72rem; color: #414d5a; border: 1px solid #e4e8ed; border-radius: 3px; padding: .15rem .4rem; font-variant-numeric: tabular-nums; }
+.rla3-tally span.is-current { border-color: #2356a8; background: #eef3fb; color: #173f78; font-weight: 700; }
+.rla3-tally i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; }
+.rla3-probs { display: grid; grid-template-columns: auto 1fr auto; gap: .25rem .5rem; align-items: center; font-size: .78rem; margin-top: .3rem; font-variant-numeric: tabular-nums; }
+.rla3-probs b { font-weight: 500; color: #414d5a; }
+.rla3-probs span.rla3-bar { height: 9px; border-radius: 2px; background: #eef1f5; position: relative; }
+.rla3-probs span.rla3-bar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 2px; }
+.rla3-effect { display: grid; grid-template-columns: auto 1fr 1fr; gap: .3rem .6rem; align-items: center; font-size: .76rem; margin-top: .4rem; font-variant-numeric: tabular-nums; }
+.rla3-effect .rla3-head-cell { font-size: .68rem; color: #56616e; font-weight: 600; }
+.rla3-diverge { position: relative; height: 14px; background: #f4f6f8; border-radius: 2px; }
+.rla3-diverge::after { content: ''; position: absolute; left: 50%; top: -2px; bottom: -2px; width: 1px; background: #8d99a6; }
+.rla3-diverge i { position: absolute; top: 2px; bottom: 2px; border-radius: 2px; }
+.rla3-diverge em { position: absolute; top: -1px; font-style: normal; font-size: .68rem; color: #2a3846; }
+.rla3-training-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 1rem; margin-top: .9rem; align-items: start; }
+
+.rla3-legend { display: inline-flex; align-items: center; gap: .35rem; font-size: .72rem; color: #56616e; font-variant-numeric: tabular-nums; }
+.rla3-legend i { display: inline-block; width: 74px; height: 9px; border: 1px solid #cdd4dc; border-radius: 2px; }
+
+.rla3-phases { display: grid; grid-template-columns: repeat(6, 1fr); list-style: none !important; padding: 0 !important; gap: .3rem; margin: 0 0 .8rem !important; }
+.rla3-phases li { margin: 0 !important; }
+.rla3-phases button { width: 100%; min-height: 0; padding: .45rem .1rem .35rem; border: 0; border-top: 2px solid #d9dee5; border-radius: 0; background: none; color: #56616e; font-size: .7rem; font-weight: 600; text-align: center; }
+.rla3-phases button span { display: block; font-size: .66rem; font-weight: 500; }
+.rla3-phases button.is-done { border-color: #879bb8; }
+.rla3-phases button.is-current { border-color: #2356a8; color: #194581; font-weight: 700; }
+.rla3-step-title { font-size: 1rem !important; }
+.rla3-step-copy { font-size: .86rem !important; line-height: 1.6; margin-top: .2rem !important; }
+
+.rla3-numbers { margin-top: .75rem; font-size: .82rem; font-variant-numeric: tabular-nums; }
+.rla3-numbers table, .rla3-table { width: 100%; border-collapse: collapse; margin: .2rem 0 .5rem; font-size: .78rem; }
+.rla3-numbers th, .rla3-numbers td, .rla3-table th, .rla3-table td { border-bottom: 1px solid #e4e8ed; padding: .3rem .35rem; text-align: right; font-weight: 500; color: #2a3846; }
+.rla3-numbers th:first-child, .rla3-numbers td:first-child, .rla3-table th:first-child, .rla3-table td:first-child { text-align: left; color: #56616e; }
+.rla3-numbers thead th, .rla3-table thead th { font-size: .7rem; color: #56616e; font-weight: 600; }
+.rla3-numbers td.is-pick { color: #173f78; font-weight: 700; background: #eef3fb; }
+.rla3-numbers td.is-used { color: #6f4a10; font-weight: 700; background: #fbf4e6; }
+.rla3-table tr.is-current td, .rla3-table .is-current { background: #eef3fb; color: #173f78; font-weight: 700; }
+.rla3-numbers table.is-unused td { opacity: .45; background: none !important; }
+.rla3-span { grid-column: 1 / -1; }
+.rla3-wide-table { margin: 0 !important; }
+.rla3-wide-table th, .rla3-wide-table td { text-align: center !important; }
+.rla3-wide-table th[scope=row] { text-align: left !important; }
+.rla3-arith { margin: .5rem 0 .2rem; padding: .55rem .7rem; border-left: 2px solid #6d86ad; background: #f8f9fa; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .8rem; line-height: 1.75; color: #1d334b; overflow-wrap: anywhere; }
+.rla3-arith b { color: #173f78; }
+.rla3-move { display: grid; grid-template-columns: auto 1fr auto; gap: .5rem; align-items: center; font-size: .8rem; margin: .4rem 0; }
+.rla3-move-bar { position: relative; height: 10px; border-radius: 5px; background: #eef1f5; }
+.rla3-move-bar i { position: absolute; top: -3px; width: 2px; height: 16px; background: #996418; }
+.rla3-move-bar i.is-start { background: #56616e; }
+.rla3-move-bar b { position: absolute; top: 1px; height: 8px; border-radius: 4px; background: #2356a8; }
+
+.rla3-residuals { display: flex; align-items: center; gap: 1px; height: 54px; margin-top: .5rem; border-top: 1px solid #e4e8ed; border-bottom: 1px solid #e4e8ed; position: relative; }
+.rla3-residuals:empty { display: none; }
+.rla3-residuals span { flex: 1; position: relative; height: 100%; }
+.rla3-residuals span i { position: absolute; left: 0; right: 0; background: #9fb3cf; }
+.rla3-residuals span.is-tracked i { background: #996418; }
+.rla3-sync { font-size: .76rem !important; color: #56616e !important; margin-top: .6rem !important; }
+
+.rla3-controls { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; border-top: 1px solid #dce1e7; margin-top: 1rem; padding-top: 1rem; }
+.rla3-seed { font-size: .76rem; color: #56616e; }
+.rla3-export-note { font-size: .76rem !important; color: #6f4a10 !important; margin-top: .6rem !important; }
+.rla3-export-note[hidden] { display: none !important; }
+.rla3-figure[data-export-mode="true"] .rla3-controls,
+.rla3-figure[data-export-mode="true"] .rla3-chips,
+.rla3-figure[data-export-mode="true"] .rla3-start-label,
+.rla3-figure[data-export-mode="true"] .rla3-slider input { display: none !important; }
+.rla3-figure[data-export-mode="true"] .rla3-slider { grid-template-columns: auto 1fr; }
+/* Exported frames have no buttons, so an intro that talks about them would be wrong there. */
+.rla3-figure[data-a3c-update][data-export-mode="true"] .rla3-intro,
+.rla3-figure[data-a3c-async][data-export-mode="true"] .rla3-intro { display: none !important; }
+
+.rla3-chart { width: 100%; height: auto; display: block; }
+.rla3-legend-row { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; font-size: .78rem !important; color: #414d5a !important; margin: 0 0 .4rem !important; }
+.rla3-legend-row span { display: inline-flex; align-items: center; gap: .4rem; }
+.rla3-legend-row i { display: inline-block; width: 22px; height: 3px; border-radius: 2px; }
+.rla3-legend-row { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; font-size: .78rem !important; color: #414d5a !important; margin: 0 0 .4rem !important; }
+.rla3-legend-row span { display: inline-flex; align-items: center; gap: .4rem; }
+.rla3-legend-row i { display: inline-block; width: 22px; height: 3px; border-radius: 2px; }
+.rla3-big { font-size: 1.05rem !important; color: #1d2733 !important; font-weight: 650; margin: 0 0 .3rem !important; font-variant-numeric: tabular-nums; }
+.rla3-hill { margin-top: .6rem; border: 1px solid #e4e8ed; border-radius: 4px; }
+.rla3-hill svg { display: block; width: 100%; height: auto; }
+.rla3-slider { display: grid; grid-template-columns: auto 1fr auto; gap: .75rem; align-items: center; margin-top: .3rem; font-size: .82rem; }
+.rla3-slider input[type=range] { width: 100%; accent-color: #2356a8; min-height: 24px; }
+.rla3-slider output { font-variant-numeric: tabular-nums; color: #2a3846; font-weight: 600; min-width: 13.5em; text-align: right; }
+.rla3-starts { margin-top: .5rem; gap: .3rem; }
+.rla3-starts button { min-height: 32px; padding: .3rem .45rem; font-size: .72rem; }
+.rla3-curve { width: 100%; height: auto; display: block; margin-top: .7rem; }
+.rla3-training-side .rla3-big { margin-top: .5rem !important; }
+
+.rla3-native { max-width: 790px; }
+.rla3-fallback { border-left: 2px solid #a17b35; padding: .75rem .85rem; background: #fffaf0; color: #654d20 !important; font-size: .82rem !important; }
+.rla3-sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px !important; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+/* SVG text and marks */
+.rla3-figure svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #56616e; }
+.rla3-figure svg .rla3-axis { stroke: #b7c1cc; stroke-width: 1; fill: none; }
+.rla3-figure svg .rla3-tick { font-size: 15px; }
+.rla3-figure svg .rla3-label { font-size: 16px; fill: #414d5a; font-weight: 600; }
+.rla3-figure svg .rla3-note { font-size: 15px; fill: #2a3846; paint-order: stroke; stroke: #fff; stroke-width: 4px; stroke-linejoin: round; }
+
+@media (max-width: 860px) {
+  .rla3-update-grid, .rla3-training-grid, .rla3-lab-grid, .rla3-async-grid { grid-template-columns: 1fr; }
+  .rla3-workers { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .rla3-figure { padding: 1rem .8rem; }
+  .rla3-figure svg .rla3-tick { font-size: 30px; }
+  .rla3-figure svg .rla3-label { font-size: 31px; }
+  .rla3-figure svg .rla3-note { font-size: 30px; }
+  .rla3-figure .rla3-chart .rla3-tick { font-size: 26px; }
+  .rla3-curve .rla3-tick { font-size: 30px; }
+  /* The histogram's view box is narrow, so it needs smaller type than the wide charts. */
+  .rla3-figure svg[data-async-hist] .rla3-tick, .rla3-figure svg[data-async-hist] .rla3-label { font-size: 18px; }
+  .rla3-curve .rla3-minor { display: none; }
+  .rla3-figure h3 { font-size: 1.25rem; }
+  .rla3-phases button { font-size: .62rem; }
+  .rla3-phases button span { font-size: .6rem; }
+  .rla3-slider { grid-template-columns: 1fr; gap: .3rem; }
+  .rla3-slider output { text-align: left; min-width: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rla3-figure * { transition: none !important; animation: none !important; }
+}
+@media print {
+  .rla3-controls, .rla3-chips { display: none !important; }
+}

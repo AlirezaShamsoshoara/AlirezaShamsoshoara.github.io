@@ -1,0 +1,42 @@
+<section class="rla3-figure rla3-update" id="a3c-update" data-a3c-update data-src="{{ '/assets/media/rl/a3c/a3c-update-steps.json' | relative_url }}" aria-labelledby="a3c-update-title">
+  <header class="rla3-head">
+    <p class="rla3-eyebrow">Figure 2 · One update from the recorded run</p>
+    <h3 id="a3c-update-title">Follow one worker's rollout into the shared network</h3>
+    <p class="rla3-intro">Each button is a real update from the training run: a worker's rollout of up to 20 steps, its returns and advantages, the loss, the push to the shared network, and what changed. The four were picked by fixed rules: the first update, the first crash rollout of at least 12 steps, the first landing on the pad, and the first crash of at least 12 steps after step 280,000.</p>
+  </header>
+  <div class="rla3-chips" role="group" aria-label="Choose an update" data-update-chips></div>
+  <p class="rla3-chip-note" data-update-note></p>
+  <div class="rla3-update-grid">
+    <div class="rla3-panel">
+      <div class="rla3-scene" data-update-scene>
+        <svg viewBox="-20 -70 640 470" role="img" aria-label="The lander's flight in this episode, with the rollout highlighted"></svg>
+      </div>
+      <div class="rla3-strip" data-update-strip aria-hidden="true">
+        <svg viewBox="0 0 600 150"></svg>
+      </div>
+      <p class="rla3-caption" data-update-caption></p>
+    </div>
+    <div class="rla3-panel rla3-steps-panel">
+      <ol class="rla3-phases" data-phases>
+        <li><button type="button" data-phase="0"><span>1</span>Collect</button></li>
+        <li><button type="button" data-phase="1"><span>2</span>Returns</button></li>
+        <li><button type="button" data-phase="2"><span>3</span>Advantages</button></li>
+        <li><button type="button" data-phase="3"><span>4</span>Loss</button></li>
+        <li><button type="button" data-phase="4"><span>5</span>Push</button></li>
+        <li><button type="button" data-phase="5"><span>6</span>Effect</button></li>
+      </ol>
+      <h4 class="rla3-step-title" data-step-title></h4>
+      <p class="rla3-step-copy" data-step-copy></p>
+      <div class="rla3-numbers" data-numbers></div>
+    </div>
+  </div>
+  <div class="rla3-controls" data-update-controls>
+    <button type="button" data-action="previous">← Previous step</button>
+    <button type="button" data-action="next">Next step →</button>
+    <button type="button" data-action="play">Play this update</button>
+    <button type="button" data-action="track">Track another step</button>
+  </div>
+  <p class="rla3-export-note" data-export-note hidden></p>
+  <p class="rla3-sr-only" aria-live="polite" data-update-live></p>
+  <noscript><p class="rla3-fallback">This figure needs JavaScript to step through the recorded update. The text below works through the same numbers.</p></noscript>
+</section>
