@@ -5,6 +5,8 @@ layout: rl-article
 hero_image: /assets/media/rl/a3c/a3c-hero.svg
 hero_alt: "One recorded A3C update: a worker's LunarLander rollout, its action probabilities and advantages, and the push to the shared network that four workers update in turn."
 permalink: /blog/rl-from-zero/a3c/
+medium_url: https://medium.com/@a.shamsoshoara/a3c-from-scoring-actions-to-choosing-them-1ba75355a15c
+substack_url: https://ali1956283.substack.com/p/a3c-from-scoring-actions-to-choosing
 categories: [interesting-blogs, reinforcement-learning]
 series: rl-from-zero
 series_part: 3
