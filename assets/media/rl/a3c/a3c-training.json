@@ -1,0 +1,64 @@
+{
+ "what": "Figure 4 of the A3C post: the best checkpoint on the 10 test starts, then every other saved checkpoint, then that best checkpoint flying from start 1.",
+ "interpretation": "Greedy flights of saved checkpoints from one recorded run on 10 fixed starts; the best is chosen on those same starts, so it is a demonstration, not an evaluation statistic.",
+ "frames": 185,
+ "duration_ms": 34600,
+ "capture": {
+  "device_scale_factor": 2,
+  "viewport_css_px": [
+   1280,
+   1000
+  ],
+  "frame_px": [
+   2072,
+   1920
+  ]
+ },
+ "gif": {
+  "path": "assets/media/rl/a3c/a3c-training.gif",
+  "bytes": 14296141,
+  "sha256": "128bae85c41be4e4f97b0a29d1ece46a282e0ed8c648d8bead2440b4599a2174",
+  "size": [
+   1036,
+   960
+  ],
+  "scale_from_capture": 0.5
+ },
+ "webm": {
+  "path": "assets/media/rl/a3c/a3c-training.webm",
+  "bytes": 2749461,
+  "sha256": "06ec62e1bc7bca1f99d9f7b52b92c3df2318052d600d637f9a4bb2654d020532",
+  "codec": "vp9",
+  "size": [
+   2072,
+   1920
+  ],
+  "pix_fmt": "yuv420p",
+  "color_range": "tv",
+  "color_space": "bt709",
+  "duration_s": 34.6
+ },
+ "mp4": {
+  "path": "assets/media/rl/a3c/a3c-training.mp4",
+  "bytes": 2077472,
+  "sha256": "4c86c39e76b69c37d5c9fa8487b4812dfb9fb6d0a9e6896899c1a12d2abb8409",
+  "codec": "h264",
+  "size": [
+   2072,
+   1920
+  ],
+  "pix_fmt": "yuv420p",
+  "color_range": "tv",
+  "color_space": "bt709",
+  "duration_s": 34.6
+ },
+ "poster": {
+  "path": "assets/media/rl/a3c/a3c-training.png",
+  "bytes": 282723,
+  "sha256": "e505be90775e0ab6be88ed061d353c1cf2fe00ccbabe55de03e10dbc745ca306",
+  "size": [
+   2072,
+   1920
+  ]
+ }
+}

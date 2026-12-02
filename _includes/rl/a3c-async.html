@@ -1,0 +1,30 @@
+<section class="rla3-figure rla3-async" id="a3c-async" data-a3c-async data-src="{{ '/assets/media/rl/a3c/a3c-async.json' | relative_url }}" aria-labelledby="a3c-async-title">
+  <header class="rla3-head">
+    <p class="rla3-eyebrow">Figure 3 · Four workers, one network</p>
+    <h3 id="a3c-async-title">Who pushed when, and what each worker was doing</h3>
+    <p class="rla3-intro">Every dot is one push to the shared network, in the order the run applied them. Select a push to see how out of date the worker's copy was when it collected that rollout.</p>
+  </header>
+  <div class="rla3-chips" role="group" aria-label="Part of the run" data-async-chips></div>
+  <div class="rla3-panel">
+    <svg class="rla3-chart" viewBox="0 0 960 250" data-async-lanes role="img" aria-label="Pushes by worker over a window of global updates"></svg>
+    <p class="rla3-caption" data-async-caption></p>
+  </div>
+  <div class="rla3-async-grid">
+    <div class="rla3-panel">
+      <h4>At the middle of the run, update <span data-snapshot-version></span></h4>
+      <div class="rla3-workers" data-async-workers></div>
+    </div>
+    <div class="rla3-panel">
+      <h4>Staleness: other workers' pushes in between, over all <span data-async-total></span> updates</h4>
+      <svg class="rla3-chart" viewBox="0 0 420 270" data-async-hist role="img" aria-label="How many updates other workers pushed between a worker's refresh and its push"></svg>
+      <p class="rla3-caption" data-async-hist-caption></p>
+    </div>
+  </div>
+  <div class="rla3-panel">
+    <h4>Same code, same seed, three runs</h4>
+    <p class="rla3-legend-row" data-async-runs-legend></p>
+    <svg class="rla3-chart" viewBox="0 0 960 300" data-async-runs role="img" aria-label="Training returns of three runs with the same seed"></svg>
+    <p class="rla3-caption" data-async-runs-caption></p>
+  </div>
+  <noscript><p class="rla3-fallback">This figure needs JavaScript. In the recorded run, 21,611 of 25,786 pushes were applied exactly three updates after the worker last refreshed its copy.</p></noscript>
+</section>

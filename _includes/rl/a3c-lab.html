@@ -1,0 +1,30 @@
+<section class="rla3-figure rla3-lab" id="a3c-lab" data-a3c-lab aria-labelledby="a3c-lab-title">
+  <header class="rla3-head">
+    <p class="rla3-eyebrow">Figure 1 · Policy-gradient lab</p>
+    <h3 id="a3c-lab-title">Why subtract what you expected?</h3>
+    <p class="rla3-intro">One situation, three choices, noisy rewards that are all bad: about −10, −9.4 and −10.6, so the middle choice is the best. Forty learners each sample a choice, see its reward and take one actor step, 600 times. This runs in your browser; it is not LunarLander.</p>
+  </header>
+  <div class="rla3-lab-controls">
+    <div class="rla3-chips" role="group" aria-label="Baseline" data-lab-baseline></div>
+    <div class="rla3-chips" role="group" aria-label="Step size" data-lab-step></div>
+    <div class="rla3-chips" role="group" aria-label="Entropy bonus" data-lab-entropy></div>
+  </div>
+  <div class="rla3-lab-grid">
+    <div class="rla3-panel">
+      <svg class="rla3-chart" viewBox="0 0 720 400" data-lab-chart role="img" aria-label="Probability of the best choice over 600 updates for 40 learners"></svg>
+    </div>
+    <div class="rla3-panel rla3-lab-side">
+      <p class="rla3-big" data-lab-count></p>
+      <p class="rla3-step-copy" data-lab-copy></p>
+      <table class="rla3-table" data-lab-table>
+        <thead><tr><th scope="col">Setting</th><th scope="col">Best choice</th><th scope="col">Stuck</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+  <div class="rla3-controls">
+    <button type="button" data-action="seed">New seed</button>
+    <span class="rla3-seed" data-lab-seed></span>
+  </div>
+  <noscript><p class="rla3-fallback">This lab needs JavaScript. With seed 3, a step size of 0.05 and no entropy bonus, 20 of 40 learners preferred the best choice after 600 updates without a baseline, and 38 of 40 with a learned baseline.</p></noscript>
+</section>

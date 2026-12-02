@@ -1,0 +1,94 @@
+{
+ "what": "The repository agent GIF for RL-from-zero A3C on LunarLander-v3, copied byte for byte, with its still poster and provenance.",
+ "source": {
+  "repository": "https://github.com/AlirezaShamsoshoara/RL-from-zero",
+  "revision": "f1563be804410939adf0b45ff93fd6f09f589cc3",
+  "gif": "A3C/assets/a3c_lunarlander.gif",
+  "config": "A3C/configs/lunarlander_greedy.yaml",
+  "checkpoint": "A3C/checkpoints/checkpoint_250004.pt (also saved as best_greedy.pt; not committed)"
+ },
+ "files": {
+  "gif": {
+   "path": "assets/media/rl/a3c/lunarlander-a3c.gif",
+   "sha256": "3e055d2af2364dee30accfde6a090186acb101c9064104f55e6063c675ac1933",
+   "bytes": 1866627,
+   "size": [
+    600,
+    458
+   ],
+   "frames": 602,
+   "duration_ms": 26840
+  },
+  "poster": {
+   "path": "assets/media/rl/a3c/lunarlander-a3c.png",
+   "sha256": "824e3ea3b532b868002d9520ac6bd6bd6976be8a3ea095ae3bb84948dc82936b",
+   "bytes": 10175,
+   "size": [
+    600,
+    458
+   ],
+   "made_from": "first frame of the GIF"
+  }
+ },
+ "checkpoint": {
+  "sha256": "374746e965281a1baaef83832f03681f5759f1ba65abd7911bc60d84a7d58406",
+  "step_tag": 250004,
+  "note": "Saved by an earlier training run in the repository history; it carries no embedded config."
+ },
+ "checkpoint_selection": "Development-only comparison of complete greedy episodes across saved snapshots (20 episodes from seed 90000), then confirmation on two separate 100-episode ranges.",
+ "gif_selection": {
+  "rule": "make_gif.py: 8 greedy episodes from seed 480000, keep the 3 highest native returns",
+  "returns": [
+   255.0,
+   190.53,
+   244.48,
+   14.1,
+   133.91,
+   225.12,
+   237.35,
+   269.39
+  ],
+  "selected_seeds": [
+   480007,
+   480000,
+   480002
+  ],
+  "selected_returns": [
+   269.39,
+   255.0,
+   244.48
+  ]
+ },
+ "unfiltered_evaluation": {
+  "policy": "greedy argmax, native rewards, no filtering",
+  "ranges": {
+   "380000": {
+    "episodes": 100,
+    "seeds": "380000 to 380099",
+    "mean_return": 212.04,
+    "std_return": 47.8,
+    "native_landings": 99,
+    "on_pad": 66,
+    "crashes": 1,
+    "timeouts": 0
+   },
+   "580000": {
+    "episodes": 100,
+    "seeds": "580000 to 580099",
+    "mean_return": 209.32,
+    "std_return": 70.62,
+    "native_landings": 93,
+    "on_pad": 69,
+    "crashes": 7,
+    "timeouts": 0
+   }
+  },
+  "pooled": {
+   "episodes": 200,
+   "mean_return": 210.68,
+   "std_return": 60.32
+  },
+  "reproduced": "Re-running the repository evaluator on this checkpoint reproduced both committed summaries exactly."
+ },
+ "interpretation": "A selected showcase of 3 of 8 greedy episodes, not an evaluation statistic. One training seed with asynchronous scheduling; not evidence of convergence from every run."
+}
