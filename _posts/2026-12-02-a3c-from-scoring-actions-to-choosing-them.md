@@ -12,6 +12,7 @@ series: rl-from-zero
 series_part: 3
 tags: [rl-from-zero, a3c, interactive]
 excerpt: "Learn the policy itself: follow a real LunarLander rollout through returns, advantages and one asynchronous push to a shared network."
+card_image: /assets/media/rl/a3c/a3c-card.png
 read_time: true
 stylesheets:
   - /assets/css/rl/a3c.css

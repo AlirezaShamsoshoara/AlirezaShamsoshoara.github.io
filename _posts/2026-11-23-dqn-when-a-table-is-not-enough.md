@@ -12,6 +12,7 @@ series: rl-from-zero
 series_part: 2
 tags: [rl-from-zero, dqn, interactive]
 excerpt: "Replace the table with a network, then follow one real gradient step through replay, a frozen target, and a value map that changes everywhere at once."
+card_image: /assets/media/rl/dqn/dqn-card.png
 read_time: true
 stylesheets:
   - /assets/css/rl/dqn.css
