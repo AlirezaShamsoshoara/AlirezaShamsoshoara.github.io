@@ -52,9 +52,11 @@ The repository spans tabular methods, deep value-based learning, policy gradient
 ## Posts in this series
 
 {% assign series_posts = site.posts | where: "series", "rl-from-zero" | sort: "series_part" %}
+<div class="post-cards">
 {% for post in series_posts %}
-  {% include archive-single.html %}
+  {% if post.card_image %}{% include rl/post-card.html %}{% else %}{% include archive-single.html %}{% endif %}
 {% endfor %}
+</div>
 
 ## Follow the series
 

@@ -1,0 +1,11 @@
+{% comment %}A post in a series list, shown with its card image (front matter card_image). Used by the Interesting Blogs and series pages.{% endcomment %}
+{% include base_path %}
+<article class="post-card">
+  <a class="post-card__media" href="{{ base_path }}{{ post.url }}" tabindex="-1" aria-hidden="true"><img src="{{ base_path }}{{ post.card_image }}" alt="" width="600" height="400" loading="lazy" decoding="async"></a>
+  <div class="post-card__body">
+    {% if post.series_part %}<p class="post-card__part">Part {{ post.series_part }}</p>{% endif %}
+    <h3 class="post-card__title"><a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ post.title }}</a></h3>
+    {% if post.excerpt %}<p class="post-card__excerpt">{{ post.excerpt | strip_html | strip }}</p>{% endif %}
+    <p class="post-card__meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>{% if post.read_time_text %} · {{ post.read_time_text | split: "·" | last | strip }}{% endif %}</p>
+  </div>
+</article>

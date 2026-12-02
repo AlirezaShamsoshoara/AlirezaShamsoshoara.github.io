@@ -12,6 +12,7 @@ series: rl-from-zero
 series_part: 1
 tags: [rl-from-zero, q-learning, interactive]
 excerpt: "Follow one experience into one changed table cell, then watch exploration and delayed rewards turn local updates into a policy."
+card_image: /assets/media/rl/qlearning/qlearning-card.png
 read_time: true
 stylesheets:
   - /assets/css/rl/qlearning.css

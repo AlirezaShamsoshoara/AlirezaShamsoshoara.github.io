@@ -13,9 +13,11 @@ Posts about open-source projects I'm working on, sharing outcomes, results, and 
 {% assign series_posts = site.posts | where: "series", series.id | sort: "series_part" %}
 <h2 class="archive__subtitle"><a href="{{ base_path }}{{ series.url }}">{{ series.title }}</a></h2>
 <p>{{ series.summary }} <a href="{{ base_path }}{{ series.url }}">Series overview &rarr;</a></p>
+<div class="post-cards">
 {% for post in series_posts %}
-  {% include archive-single.html %}
+  {% if post.card_image %}{% include rl/post-card.html %}{% else %}{% include archive-single.html %}{% endif %}
 {% endfor %}
+</div>
 {% if series_posts.size == 0 %}
 <p><em>First post coming soon.</em></p>
 {% endif %}
