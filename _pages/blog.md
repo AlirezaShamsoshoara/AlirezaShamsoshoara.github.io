@@ -22,18 +22,18 @@ In this section, I share outcomes, results, and lessons learned from open-source
 I read AI and ML research papers daily and post concise summaries here. Each entry covers the key contributions, methods, and takeaways from recent papers across topics like deep learning, reinforcement learning, NLP, computer vision, and more.
 
 <!-- LATEST_PAPERS_START -->
-**Latest — December 2, 2026**
+**Latest — December 3, 2026**
 
-1. **Freehand** — Finds that frontier agents can outperform more prescriptive harnesses when allowed to manage their own workflows. [arxiv.org/abs/2612.02442](https://arxiv.org/abs/2612.02442)
-2. **Generative Renderers** — Maps how video models can turn explicit scene specifications into controllable visual worlds. [arxiv.org/abs/2612.02428](https://arxiv.org/abs/2612.02428)
-3. **EnvOpt** — Turns recurring agent failures into executable training environments refined through feedback. [arxiv.org/abs/2611.41901](https://arxiv.org/abs/2611.41901)
-4. **EvalOpt** — Refines automated evaluators with targeted human feedback to better judge open-ended outputs. [arxiv.org/abs/2612.02431](https://arxiv.org/abs/2612.02431)
-5. **Sage-Med-Harness** — Builds task-specific medical agents from reusable components checked through independent trial runs. [arxiv.org/abs/2612.02356](https://arxiv.org/abs/2612.02356)
-6. **Sage-Interaction** — Keeps multimodal conversations responsive while delegating longer tasks to a background agent. [arxiv.org/abs/2612.02084](https://arxiv.org/abs/2612.02084)
-7. **VideoRSI** — Grounds code-to-video self-improvement in geometric and motion checks rather than frame-only judgments. [arxiv.org/abs/2611.38151](https://arxiv.org/abs/2611.38151)
-8. **CohereWorld** — Trains interactive world models to preserve scene identity and geometry across actions and revisits. [arxiv.org/abs/2612.02452](https://arxiv.org/abs/2612.02452)
-9. **LIFE-VLR** — Shows that better formation and readout of visual latent states can improve reasoning across diverse benchmarks. [arxiv.org/abs/2611.39353](https://arxiv.org/abs/2611.39353)
-10. **LeanWAM** — Cuts video-backed robot policy training costs while retaining supervision from predicted future observations. [arxiv.org/abs/2612.02077](https://arxiv.org/abs/2612.02077)
+1. **EmbodiVerse** — Tests whether physical intelligence survives unfamiliar robot bodies, missing configuration details, and hardware faults. [arxiv.org/abs/2612.04362](https://arxiv.org/abs/2612.04362)
+2. **Beers** — Adds direct pixel generation and editing to a pretrained vision-language model without a separate diffusion backbone. [arxiv.org/abs/2612.03216](https://arxiv.org/abs/2612.03216)
+3. **DiffusionPOND** — Uses reward-guided distribution matching to improve few-step generators across image, video, and audio-video tasks. [arxiv.org/abs/2612.03900](https://arxiv.org/abs/2612.03900)
+4. **Quartet4D** — Makes motion reasoning more reliable by aligning trajectory evidence with the perspective a question requires. [arxiv.org/abs/2612.04349](https://arxiv.org/abs/2612.04349)
+5. **3AGameFactory-GameBench** — Evaluates complete game production, exposing the gap between strong individual assets and playable finished games. [arxiv.org/abs/2612.01413](https://arxiv.org/abs/2612.01413)
+6. **Neso** — Trains language models to control robot end effectors through reinforcement learning with a structured curriculum. [arxiv.org/abs/2612.02557](https://arxiv.org/abs/2612.02557)
+7. **WAMderer** — Grounds joint camera-motion and video generation in geometry to keep predicted actions and viewpoints coherent. [arxiv.org/abs/2612.04359](https://arxiv.org/abs/2612.04359)
+8. **DriveBlox** — Combines code-defined driving scenes with instance-level memory to preserve returning vehicles and control motion. [arxiv.org/abs/2612.04169](https://arxiv.org/abs/2612.04169)
+9. **PrevisWorld** — Pinpoints where agentic video pipelines fail, from executable 3D scene construction to final visual task fulfillment. [arxiv.org/abs/2612.02018](https://arxiv.org/abs/2612.02018)
+10. **WeGen2** — Unifies multimodal understanding, generation, and editing through native pixel-space modeling with sparse parameter activation. [arxiv.org/abs/2612.01618](https://arxiv.org/abs/2612.01618)
 <!-- LATEST_PAPERS_END -->
 
 [Browse all paper summaries &rarr;](/blog/ai-papers/)
