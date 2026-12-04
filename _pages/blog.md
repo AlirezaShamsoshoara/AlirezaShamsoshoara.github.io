@@ -22,18 +22,18 @@ In this section, I share outcomes, results, and lessons learned from open-source
 I read AI and ML research papers daily and post concise summaries here. Each entry covers the key contributions, methods, and takeaways from recent papers across topics like deep learning, reinforcement learning, NLP, computer vision, and more.
 
 <!-- LATEST_PAPERS_START -->
-**Latest — December 3, 2026**
+**Latest — December 4, 2026**
 
-1. **EmbodiVerse** — Tests whether physical intelligence survives unfamiliar robot bodies, missing configuration details, and hardware faults. [arxiv.org/abs/2612.04362](https://arxiv.org/abs/2612.04362)
-2. **Beers** — Adds direct pixel generation and editing to a pretrained vision-language model without a separate diffusion backbone. [arxiv.org/abs/2612.03216](https://arxiv.org/abs/2612.03216)
-3. **DiffusionPOND** — Uses reward-guided distribution matching to improve few-step generators across image, video, and audio-video tasks. [arxiv.org/abs/2612.03900](https://arxiv.org/abs/2612.03900)
-4. **Quartet4D** — Makes motion reasoning more reliable by aligning trajectory evidence with the perspective a question requires. [arxiv.org/abs/2612.04349](https://arxiv.org/abs/2612.04349)
-5. **3AGameFactory-GameBench** — Evaluates complete game production, exposing the gap between strong individual assets and playable finished games. [arxiv.org/abs/2612.01413](https://arxiv.org/abs/2612.01413)
-6. **Neso** — Trains language models to control robot end effectors through reinforcement learning with a structured curriculum. [arxiv.org/abs/2612.02557](https://arxiv.org/abs/2612.02557)
-7. **WAMderer** — Grounds joint camera-motion and video generation in geometry to keep predicted actions and viewpoints coherent. [arxiv.org/abs/2612.04359](https://arxiv.org/abs/2612.04359)
-8. **DriveBlox** — Combines code-defined driving scenes with instance-level memory to preserve returning vehicles and control motion. [arxiv.org/abs/2612.04169](https://arxiv.org/abs/2612.04169)
-9. **PrevisWorld** — Pinpoints where agentic video pipelines fail, from executable 3D scene construction to final visual task fulfillment. [arxiv.org/abs/2612.02018](https://arxiv.org/abs/2612.02018)
-10. **WeGen2** — Unifies multimodal understanding, generation, and editing through native pixel-space modeling with sparse parameter activation. [arxiv.org/abs/2612.01618](https://arxiv.org/abs/2612.01618)
+1. **PuzzleMixEscape** — Exposes the gap between solving isolated visual puzzles and completing escape-room plans that require sustained exploration. [arxiv.org/abs/2612.00725](https://arxiv.org/abs/2612.00725)
+2. **Time to Ground** — Measures whether GUI grounding is fast enough for practical computer use, not just accurate on static screenshots. [arxiv.org/abs/2611.41659](https://arxiv.org/abs/2611.41659)
+3. **Recurloop Transformer** — Reuses weights across depth and tokens to improve language-model compute efficiency and training speed. [arxiv.org/abs/2612.03907](https://arxiv.org/abs/2612.03907)
+4. **Seoul World Model 2** — Combines geospatial reasoning and camera-route planning to simulate real-city scenes from street level to aerial views. [arxiv.org/abs/2612.05086](https://arxiv.org/abs/2612.05086)
+5. **Agentic Geometric Perception** — Lets coding agents assemble sample-specific geometry pipelines from existing tools without task-specific training. [arxiv.org/abs/2612.06322](https://arxiv.org/abs/2612.06322)
+6. **EviPilot** — Transfers evidence-grounded visual-question training into embodied tool use without simulator rollouts during post-training. [arxiv.org/abs/2612.05163](https://arxiv.org/abs/2612.05163)
+7. **USDCraft v2** — Generates physics-aware simulation assets with a reusable repair loop that supports real-robot transfer. [arxiv.org/abs/2612.03411](https://arxiv.org/abs/2612.03411)
+8. **AnyFlow 2.0** — Improves few-step diffusion distillation by supervising student trajectories and distributions together while preserving diversity. [arxiv.org/abs/2612.05524](https://arxiv.org/abs/2612.05524)
+9. **Grounded Policy Learning** — Uses counterfactual screen evidence to train computer-use agents to act on what they actually see. [arxiv.org/abs/2612.04357](https://arxiv.org/abs/2612.04357)
+10. **WBench-Long** — Reveals navigation and spatial-memory failures that short interactive world-model evaluations miss. [arxiv.org/abs/2612.05396](https://arxiv.org/abs/2612.05396)
 <!-- LATEST_PAPERS_END -->
 
 [Browse all paper summaries &rarr;](/blog/ai-papers/)
