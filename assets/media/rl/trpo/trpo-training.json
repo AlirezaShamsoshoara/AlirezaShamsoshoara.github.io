@@ -1,0 +1,101 @@
+{
+ "what": "Figure 3 of the TRPO post: five real flights of saved policies from test start 1, sampled and greedy.",
+ "interpretation": "Flights of per-update snapshots of the recorded run on a fixed test start; one start per segment, so a demonstration, not an evaluation statistic.",
+ "frames": 391,
+ "duration_ms": 23440,
+ "capture": {
+  "device_scale_factor": 2,
+  "viewport_css_px": [
+   1280,
+   1000
+  ],
+  "frame_px": [
+   824,
+   1360
+  ]
+ },
+ "gif": {
+  "path": "assets/media/rl/trpo/trpo-training.gif",
+  "bytes": 10422312,
+  "sha256": "0cd335007e1d46be7402a69ad6fbf20ed4f61f8d2a476a6c9d214e70ea216207",
+  "size": [
+   412,
+   680
+  ],
+  "scale_from_capture": 0.5
+ },
+ "webm": {
+  "path": "assets/media/rl/trpo/trpo-training.webm",
+  "bytes": 1660394,
+  "sha256": "42cd9889e25d29e1d93e294e6faaa05604fb414563bb3c271fb5d3194863985c",
+  "codec": "vp9",
+  "size": [
+   824,
+   1360
+  ],
+  "pix_fmt": "yuv420p",
+  "color_range": "tv",
+  "color_space": "bt709",
+  "duration_s": 23.44
+ },
+ "mp4": {
+  "path": "assets/media/rl/trpo/trpo-training.mp4",
+  "bytes": 1458606,
+  "sha256": "734e5c64fabe8cd5f0c5e454207f5fc3dfe5d8038a8228a47d78b9bdfe6c170c",
+  "codec": "h264",
+  "size": [
+   824,
+   1360
+  ],
+  "pix_fmt": "yuv420p",
+  "color_range": "tv",
+  "color_space": "bt709",
+  "duration_s": 23.44
+ },
+ "poster": {
+  "path": "assets/media/rl/trpo/trpo-training.png",
+  "bytes": 426288,
+  "sha256": "b9ae1b3d88cf77b4d50bdfc0c91aea2fd74f5da840ef4bc90db7d346f53eb9bc",
+  "size": [
+   2072,
+   2100
+  ]
+ },
+ "flights": [
+  {
+   "update": 0,
+   "mode": "sampled",
+   "start": 1,
+   "steps": 500,
+   "note": "Before training, sampled: random swinging"
+  },
+  {
+   "update": 24,
+   "mode": "sampled",
+   "start": 1,
+   "steps": 95,
+   "note": "After update 24, sampled actions"
+  },
+  {
+   "update": 24,
+   "mode": "greedy",
+   "start": 1,
+   "steps": 85,
+   "note": "After update 24, greedy: always the most likely torque"
+  },
+  {
+   "update": 40,
+   "mode": "greedy",
+   "start": 1,
+   "steps": 500,
+   "note": "After update 40, greedy: no torque at every step, so it never swings"
+  },
+  {
+   "update": 48,
+   "mode": "sampled",
+   "start": 1,
+   "steps": 90,
+   "note": "After update 48, sampled actions"
+  }
+ ]
+}

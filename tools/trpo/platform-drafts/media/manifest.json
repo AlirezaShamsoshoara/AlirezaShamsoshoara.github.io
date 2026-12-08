@@ -1,0 +1,54 @@
+{
+ "what": "Media for the Medium and Substack versions of RL From Zero Part 4 (TRPO), captured at device scale factor 2 from the post\u2019s own figures.",
+ "files": {
+  "lab.png": {
+   "bytes": 372937,
+   "sha256": "ef0e35be07296320d797c87b5af3361974577e171f218806bfa3446de81cf133",
+   "size": [
+    2072,
+    1818
+   ]
+  },
+  "update.gif": {
+   "bytes": 767199,
+   "sha256": "770fc89c2b70135b77f920d5e5a8ad2fb899e3cd109d687c3ae50f206500eef0",
+   "size": [
+    1036,
+    980
+   ]
+  },
+  "update.png": {
+   "bytes": 381869,
+   "sha256": "4784dc7d24aa898f59c206e1648f740e319c9bf9672e48f16dedf6d69bf5d5dc",
+   "size": [
+    2072,
+    1840
+   ]
+  },
+  "training.png": {
+   "bytes": 414819,
+   "sha256": "cc8448d887c9eb4a3991fa9b78c57d76710eba284e78831ebe9df386ac2b81cc",
+   "size": [
+    2072,
+    2100
+   ]
+  },
+  "sweep.png": {
+   "bytes": 535229,
+   "sha256": "45ee69e292bf15318610869a5537704101834361f828aeb7db88b38d0c0ce6d5",
+   "size": [
+    2072,
+    2682
+   ]
+  }
+ },
+ "notes": {
+  "update.gif": "Update 24 of the recorded run, opening on its effect so a still copy makes sense alone.",
+  "lab.png": "A one-state teaching model, not the recorded run."
+ },
+ "also_used": {
+  "title image": "assets/media/rl/trpo/trpo-hero.png",
+  "training clip": "assets/media/rl/trpo/trpo-training.gif",
+  "real agent": "assets/media/rl/trpo/acrobot-trpo.gif"
+ }
+}

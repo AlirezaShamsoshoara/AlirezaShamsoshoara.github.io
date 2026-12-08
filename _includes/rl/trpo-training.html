@@ -1,0 +1,33 @@
+<section class="rltr-figure rltr-training" id="trpo-training" data-trpo-training data-src="{{ '/assets/media/rl/trpo/trpo-timeline.json' | relative_url }}" aria-labelledby="trpo-training-title">
+  <header class="rltr-head">
+    <p class="rltr-eyebrow">Figure 3 · All 48 updates</p>
+    <h3 id="trpo-training-title">Small, steady steps, and one surprise</h3>
+    <p class="rltr-intro">Every update of the recorded run. After each update the policy was saved and flown, with nothing learning, from the same 20 test starts: once sampling its actions, once always taking the most likely action. Pick an update and a start to watch that policy fly.</p>
+  </header>
+  <div class="rltr-training-grid">
+    <div class="rltr-panel">
+      <h4>How far each update moved the policy</h4>
+      <p class="rltr-legend-row" data-kl-legend></p>
+      <svg class="rltr-chart" viewBox="0 0 640 220" data-kl-chart role="img" aria-label="KL divergence of each accepted update and the bound"></svg>
+      <h4>What the policy scored</h4>
+      <p class="rltr-legend-row" data-return-legend></p>
+      <svg class="rltr-chart" viewBox="0 0 640 250" data-return-chart role="img" aria-label="Training returns and the mean return on 20 test starts, sampled and greedy"></svg>
+      <h4>States where the most likely torque changed</h4>
+      <svg class="rltr-chart" viewBox="0 0 640 150" data-flip-chart role="img" aria-label="Number of states, out of 8,192, whose most likely action changed in each update"></svg>
+      <p class="rltr-caption" data-training-caption></p>
+    </div>
+    <div class="rltr-panel rltr-training-side">
+      <div class="rltr-slider"><label for="trpo-snapshot">After update</label><input id="trpo-snapshot" type="range" min="0" max="48" step="1" value="24" data-snapshot-slider><output data-snapshot-label></output></div>
+      <div class="rltr-chips" role="group" aria-label="How the policy acts" data-mode-chips></div>
+      <p class="rltr-caption rltr-start-label">Test start:</p>
+      <div class="rltr-chips rltr-starts" role="group" aria-label="Test start" data-start-chips></div>
+      <div class="rltr-scene-wrap"><div class="rltr-scene" data-flight-scene><svg viewBox="-240 -240 480 480" role="img" aria-label="The saved policy flying the selected start"></svg></div></div>
+      <p class="rltr-big" data-flight-outcome></p>
+      <p class="rltr-step-copy" data-flight-summary></p>
+      <div class="rltr-probs" data-start-probs></div>
+      <div class="rltr-controls"><button type="button" data-action="fly">Fly again</button><button type="button" data-action="play-training">Play all updates</button></div>
+      <p class="rltr-export-note" data-export-note hidden></p>
+    </div>
+  </div>
+  <noscript><p class="rltr-fallback">This figure needs JavaScript. Every one of the 48 updates kept the KL to the previous policy between 0.0032 and 0.0069, inside the bound of 0.01. On 20 fixed test starts, the sampled policy's mean return improved from −496.1 before training to −95.8 after the last update. The greedy policy reached the goal from all 20 starts after just one update and peaked at −75.5 after update 22; from update 32 on, it reached the goal from at most 2 of the 20.</p></noscript>
+</section>

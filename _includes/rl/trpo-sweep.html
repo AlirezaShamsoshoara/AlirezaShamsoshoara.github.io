@@ -1,0 +1,23 @@
+<section class="rltr-figure rltr-sweep" id="trpo-sweep" data-trpo-sweep data-src="{{ '/assets/media/rl/trpo/trpo-sweep.json' | relative_url }}" aria-labelledby="trpo-sweep-title">
+  <header class="rltr-head">
+    <p class="rltr-eyebrow">Figure 4 · How big should the trust region be?</p>
+    <h3 id="trpo-sweep-title">Three bounds, three seeds each</h3>
+    <p class="rltr-intro">The same code and recipe with the bound δ set to 0.001, 0.01 and 0.1, each trained with seeds 0, 1 and 2. Thin lines are single runs; the thick line is their average. The table evaluates each run's final policy on 100 held-out episodes.</p>
+  </header>
+  <div class="rltr-sweep-grid">
+    <div class="rltr-panel">
+      <p class="rltr-legend-row" data-sweep-legend></p>
+      <svg class="rltr-chart" viewBox="0 0 640 290" data-sweep-chart role="img" aria-label="Training returns for three trust-region sizes and three seeds"></svg>
+      <svg class="rltr-chart" viewBox="0 0 640 170" data-sweep-kl role="img" aria-label="KL of each accepted update for the three trust-region sizes"></svg>
+      <p class="rltr-caption" data-sweep-caption></p>
+    </div>
+    <div class="rltr-panel">
+      <table class="rltr-table" data-sweep-table>
+        <thead><tr><th scope="col">Bound δ</th><th scope="col">Sampled</th><th scope="col">Greedy</th><th scope="col">Real KL</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <p class="rltr-step-copy" data-sweep-copy></p>
+    </div>
+  </div>
+  <noscript><p class="rltr-fallback">This figure needs JavaScript. Averaged over three seeds, the final policies scored −123.9 (δ = 0.001), −90.3 (δ = 0.01) and −90.7 (δ = 0.1) with sampled actions on 100 held-out episodes.</p></noscript>
+</section>
