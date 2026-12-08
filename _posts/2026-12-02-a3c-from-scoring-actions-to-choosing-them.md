@@ -35,6 +35,9 @@ footer_part_label: "Part 03 of RL From Zero"
 previous_part:
   url: /blog/rl-from-zero/dqn/
   title: "DQN: when a table is not enough"
+next_part:
+  url: /blog/rl-from-zero/trpo/
+  title: "TRPO: how far can one update go?"
 next_teaser: "Next: what if every update had to stay close to the policy it started from?"
 ---
 

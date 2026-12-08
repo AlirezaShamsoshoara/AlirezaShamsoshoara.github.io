@@ -1,6 +1,6 @@
 # TRPO post tools
 
-The tools behind RL From Zero Part 4, `_drafts/trpo-how-far-can-one-update-go.md`. The browser figures load three data files in `assets/media/rl/trpo/`; everything here regenerates or checks them and the post's media.
+The tools behind RL From Zero Part 4, `_posts/2026-12-07-trpo-how-far-can-one-update-go.md`. The browser figures load three data files in `assets/media/rl/trpo/`; everything here regenerates or checks them and the post's media.
 
 ## Record and export
 
