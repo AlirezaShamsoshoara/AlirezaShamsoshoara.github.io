@@ -22,18 +22,18 @@ In this section, I share outcomes, results, and lessons learned from open-source
 I read AI and ML research papers daily and post concise summaries here. Each entry covers the key contributions, methods, and takeaways from recent papers across topics like deep learning, reinforcement learning, NLP, computer vision, and more.
 
 <!-- LATEST_PAPERS_START -->
-**Latest — December 7, 2026**
+**Latest — December 8, 2026**
 
-1. **ORGWorld** — Putting agents through a full simulated workday exposes how hard it is to juggle deadlines, policies, and colleagues. [arxiv.org/abs/2612.04464](https://arxiv.org/abs/2612.04464)
-2. **MiniMax Sparse Attention 2** — Designing sparse attention around GPU hardware cuts KV cache size fourfold in MiniMax-M4 compared with MiniMax-M3. [arxiv.org/abs/2612.07395](https://arxiv.org/abs/2612.07395)
-3. **CodeV** — A coding agent builds an executable scene plan so a video generator can better follow motion and camera directions. [arxiv.org/abs/2612.07890](https://arxiv.org/abs/2612.07890)
-4. **Zoooo-WM** — Characters remember what happened and how relationships changed, letting players step into stories already in progress. [arxiv.org/abs/2611.35062](https://arxiv.org/abs/2611.35062)
-5. **PokéWorld** — An hours-long Pokémon benchmark tests whether generated scenes still reflect choices the player made much earlier. [arxiv.org/abs/2612.07628](https://arxiv.org/abs/2612.07628)
-6. **3AGameFactory-VFX** — Turning a text prompt or video into an editable effect tree lets artists tweak the result in a game engine. [arxiv.org/abs/2612.03822](https://arxiv.org/abs/2612.03822)
-7. **DaRo** — Matching diffusion samples to real image data offers a way to fine-tune generators without a teacher or reward model. [arxiv.org/abs/2612.05783](https://arxiv.org/abs/2612.05783)
-8. **What Transfers to Action** — Tests of manipulation-related visual reasoning help predict which vision-language backbones will make better robot policies. [arxiv.org/abs/2612.05699](https://arxiv.org/abs/2612.05699)
-9. **EasySwitch** — Keeping a separate memory for each reference lets a streaming avatar return to a previous look without losing its visual context. [arxiv.org/abs/2612.05000](https://arxiv.org/abs/2612.05000)
-10. **MobileWorld-Safety** — This benchmark asks whether phone agents can finish tasks safely and recognize when they need the user’s permission. [arxiv.org/abs/2612.07271](https://arxiv.org/abs/2612.07271)
+1. **Vidu S3** — The authors report that live video editing and playable worlds both run at 1080p in real time on consumer GPUs. [arxiv.org/abs/2612.05429](https://arxiv.org/abs/2612.05429)
+2. **Levels of Embodied Intelligence** — A six-level rubric asks whether deployed robots keep learning, and none of the 24 systems reviewed had public evidence that it met the full criteria. [arxiv.org/abs/2612.05701](https://arxiv.org/abs/2612.05701)
+3. **Seoul Drive Model** — Real lane maps and traffic data let researchers test what-if scenarios on Seoul streets from multiple drivers’ viewpoints. [arxiv.org/abs/2612.11222](https://arxiv.org/abs/2612.11222)
+4. **LoopMax** — Drafting tokens in shallow passes and checking them in batches sped up decoding by 9.9× on average in the reported tests. [arxiv.org/abs/2612.11533](https://arxiv.org/abs/2612.11533)
+5. **ManyUp** — A single upsampler aligns views in 3D and sharpens features from vision models it never saw during training. [arxiv.org/abs/2612.10935](https://arxiv.org/abs/2612.10935)
+6. **UniGaussianGPT** — One model both generates and labels editable 3D scenes while preserving geometry hidden from view. [arxiv.org/abs/2612.07585](https://arxiv.org/abs/2612.07585)
+7. **ReEmbody** — Demonstrations from one robot can train a different robot to perform the same task without collecting new demonstrations on it. [arxiv.org/abs/2612.11007](https://arxiv.org/abs/2612.11007)
+8. **Unified Continuous Diffusion** — Using one diffusion model for images and text improves visual tasks but still trails autoregression at language generation and OCR. [arxiv.org/abs/2612.06732](https://arxiv.org/abs/2612.06732)
+9. **VerticalExploit** — This benchmark finds that agents can cross security boundaries on ordinary work tasks and rarely say so in their final reports. [arxiv.org/abs/2612.08340](https://arxiv.org/abs/2612.08340)
+10. **GigaEvo-Robotics** — Comparing successful and failed attempts gives robots a way to save skills they can reuse on longer tasks. [arxiv.org/abs/2612.02290](https://arxiv.org/abs/2612.02290)
 <!-- LATEST_PAPERS_END -->
 
 [Browse all paper summaries &rarr;](/blog/ai-papers/)
