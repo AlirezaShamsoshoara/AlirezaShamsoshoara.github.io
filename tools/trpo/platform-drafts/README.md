@@ -8,7 +8,7 @@
 
 The copy-friendly handoff (paste-ready Medium and Substack pages and the images ZIP) is made with the skill's `make_paste_ready.py` and shared as three separate artifacts.
 
-These are drafts to paste into each editor; they are not synced to either account. The blog post is the source: `_drafts/trpo-how-far-can-one-update-go.md`, moved to `_posts/` when it is published.
+These are drafts to paste into each editor; they are not synced to either account. The blog post is the source: `_posts/2026-12-07-trpo-how-far-can-one-update-go.md`.
 
 The code links are pinned to RL-from-zero commit `8b06b90`, the merge of the TRPO episode-boundary fix that every number in the post comes from.
 
