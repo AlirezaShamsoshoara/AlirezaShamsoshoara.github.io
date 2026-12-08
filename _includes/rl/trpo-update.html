@@ -1,0 +1,29 @@
+<section class="rltr-figure rltr-update" id="trpo-update" data-trpo-update data-src="{{ '/assets/media/rl/trpo/trpo-update-steps.json' | relative_url }}" aria-labelledby="trpo-update-title">
+  <header class="rltr-head">
+    <p class="rltr-eyebrow">Figure 2 · One recorded update, step by step</p>
+    <h3 id="trpo-update-title">From 8,192 steps of experience to one trust-region step</h3>
+    <p class="rltr-intro">Each button is a real update from the training run: the first, a middle one and the last. Step through its phases: the rollout, the advantages, the update direction, the step size, the line search and what changed. The strip and, until the last phase, the drawing follow the first of the eight copies; the last phase draws the most-changed state of the whole batch.</p>
+  </header>
+  <div class="rltr-chips" role="group" aria-label="Recorded update" data-update-chips></div>
+  <ol class="rltr-phases" data-phases></ol>
+  <div class="rltr-update-grid">
+    <div class="rltr-panel">
+      <div class="rltr-scene-wrap"><div class="rltr-scene" data-scene><svg viewBox="-240 -240 480 480" role="img" aria-label="The Acrobot at the displayed state"></svg></div></div>
+      <div class="rltr-strip" data-strip><svg viewBox="0 0 600 150" role="img" aria-label="The first copy's 1,024 steps in this rollout"></svg></div>
+      <p class="rltr-caption" data-strip-caption></p>
+    </div>
+    <div class="rltr-panel">
+      <p class="rltr-step-title rltr-big" data-step-title></p>
+      <p class="rltr-step-copy" data-step-copy></p>
+      <div class="rltr-numbers" data-numbers></div>
+      <svg class="rltr-chart" viewBox="0 0 520 260" data-phase-chart role="img" aria-label="Chart for this phase"></svg>
+      <p class="rltr-export-note" data-export-note hidden></p>
+    </div>
+  </div>
+  <div class="rltr-controls">
+    <button type="button" data-action="prev">Previous phase</button>
+    <button type="button" data-action="next">Next phase</button>
+    <button type="button" data-action="play">Play this update</button>
+  </div>
+  <noscript><p class="rltr-fallback">This figure needs JavaScript. In update 24 of the recorded run, conjugate gradient cut its squared residual from 1.0e−3 to 2.8e−8 in ten iterations; TRPO sized the step so its damped quadratic model predicted a KL of 0.01; the full step's real KL was 0.0057, so the line search accepted it at once. A plain gradient step of the same length would have changed the policy by a KL of 0.0437, 7.6 times as much.</p></noscript>
+</section>

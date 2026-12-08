@@ -8,7 +8,7 @@ layout: default
     <header class="rlql-hero">
       <span class="rlql-series"><a href="{{ '/blog/rl-from-zero/' | relative_url }}">RL From Zero</a>{% if page.series_label != blank %} <span>{{ page.series_label | escape }}</span>{% elsif page.series_part %} <span>Part {{ page.series_part }}</span>{% endif %}</span>
       <h1 id="rlql-title">{{ page.title }}</h1>
-      {% if page.hero_image %}<figure class="rlql-title-figure"><img src="{{ page.hero_image | relative_url }}" alt="{{ page.hero_alt | escape }}" width="1200" height="420" fetchpriority="high" decoding="async"/></figure>{% endif %}
+      {% if page.hero_image %}<figure class="rlql-title-figure">{% if page.hero_image_mobile %}<picture><source media="(max-width: 560px)" srcset="{{ page.hero_image_mobile | relative_url }}" width="720" height="900"><img src="{{ page.hero_image | relative_url }}" alt="{{ page.hero_alt | escape }}" width="1200" height="420" fetchpriority="high" decoding="async"/></picture>{% else %}<img src="{{ page.hero_image | relative_url }}" alt="{{ page.hero_alt | escape }}" width="1200" height="420" fetchpriority="high" decoding="async"/>{% endif %}</figure>{% endif %}
       {% if page.lede != blank %}<p class="rlql-lede">{{ page.lede | escape }}</p>{% endif %}
     {% if site.author.name or page.read_time_text != blank %}<div class="rlql-byline">{% if site.author.name %}<span>By {{ site.author.name }}</span>{% endif %}{% if page.read_time_text != blank %}<span>{{ page.read_time_text | escape }}</span>{% endif %}</div>{% endif %}
       {% if page.published == false %}<p class="rlql-draft-note">Review draft. This installment has not been published.</p>{% endif %}

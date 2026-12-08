@@ -27,6 +27,7 @@
 .rlql-hero h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.4rem, 5vw, 3.6rem); font-weight: 700; line-height: 1.15; letter-spacing: -.02em; max-width: 850px; margin: 1.25rem 0; color: #18242f; }
 .rlql-title-figure { width: 100%; margin: 1.25rem 0 1.5rem; padding: 0; background: #fff; }
 .rlql-title-figure img { display: block; width: 100%; height: auto; margin: 0 auto; border: 1px solid #e2e6eb; border-radius: 3px; }
+.rlql-title-figure picture { display: block; }
 .rlql-lede { max-width: 750px; font-size: 1.15rem; line-height: 1.7; color: #414d5a; margin: 0 0 1.3rem; }
 .rlql-byline { display: flex; gap: 1.25rem; flex-wrap: wrap; font-size: .82rem; color: var(--muted); }
 .rlql-draft-note { font-size: .78rem; margin-top: .8rem; color: #70561d; }

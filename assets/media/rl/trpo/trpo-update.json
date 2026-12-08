@@ -1,0 +1,114 @@
+{
+ "what": "Figure 2 of the TRPO post: recorded updates shown phase by phase.",
+ "interpretation": "Edited highlights of 3 of the 48 recorded updates. Every value comes from the training run.",
+ "frames": 8,
+ "duration_ms": 46800,
+ "capture": {
+  "device_scale_factor": 2,
+  "viewport_css_px": [
+   1280,
+   1000
+  ],
+  "frame_px": [
+   2072,
+   1958
+  ]
+ },
+ "gif": {
+  "path": "assets/media/rl/trpo/trpo-update.gif",
+  "bytes": 873662,
+  "sha256": "e95ff369cec8001f3817dd21ae18defbb23bd3cc888c46d99eb8a49c612eb82b",
+  "size": [
+   1036,
+   979
+  ],
+  "scale_from_capture": 0.5
+ },
+ "webm": {
+  "path": "assets/media/rl/trpo/trpo-update.webm",
+  "bytes": 4499801,
+  "sha256": "6d00462dff51f019f797a27cffdb87380bcb24824df1ca37d0ea2a85851e178b",
+  "codec": "vp9",
+  "size": [
+   2072,
+   1958
+  ],
+  "pix_fmt": "yuv420p",
+  "color_range": "tv",
+  "color_space": "bt709",
+  "duration_s": 46.8
+ },
+ "mp4": {
+  "path": "assets/media/rl/trpo/trpo-update.mp4",
+  "bytes": 3365215,
+  "sha256": "e4354bb6332cbcb4f1c6c0cb87db3e07a6de03859ee45f119ab7391fa0c32df2",
+  "codec": "h264",
+  "size": [
+   2072,
+   1958
+  ],
+  "pix_fmt": "yuv420p",
+  "color_range": "tv",
+  "color_space": "bt709",
+  "duration_s": 46.8
+ },
+ "poster": {
+  "path": "assets/media/rl/trpo/trpo-update.png",
+  "bytes": 382308,
+  "sha256": "35bc81b58de0e6975f47c48abd8b4b6400f96500a047851dbbcce4574fecfb49",
+  "size": [
+   2072,
+   1768
+  ]
+ },
+ "schedule": [
+  {
+   "update": 24,
+   "phase": 1,
+   "hold_ms": 4400,
+   "note": "Update 24 of 48, recorded: the rollout"
+  },
+  {
+   "update": 24,
+   "phase": 2,
+   "hold_ms": 6000,
+   "note": "Update 24: advantages"
+  },
+  {
+   "update": 24,
+   "phase": 3,
+   "hold_ms": 6000,
+   "note": "Update 24: the natural-gradient direction"
+  },
+  {
+   "update": 24,
+   "phase": 4,
+   "hold_ms": 6400,
+   "note": "Update 24: the step size"
+  },
+  {
+   "update": 24,
+   "phase": 5,
+   "hold_ms": 6400,
+   "note": "Update 24: the line search"
+  },
+  {
+   "update": 24,
+   "phase": 6,
+   "hold_ms": 6400,
+   "note": "Update 24: what changed"
+  },
+  {
+   "update": 48,
+   "phase": 6,
+   "hold_ms": 5600,
+   "note": "Update 48: the most-changed state swapped its preferred torque"
+  },
+  {
+   "update": 1,
+   "phase": 2,
+   "hold_ms": 5600,
+   "note": "Update 1: a time limit is bootstrapped"
+  }
+ ]
+}

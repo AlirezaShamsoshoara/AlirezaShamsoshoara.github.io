@@ -1,0 +1,26 @@
+<section class="rltr-figure rltr-lab" id="trpo-lab" data-trpo-lab aria-labelledby="trpo-lab-title">
+  <header class="rltr-head">
+    <p class="rltr-eyebrow">Figure 1 · Step-size lab</p>
+    <h3 id="trpo-lab-title">The same step, measured two ways</h3>
+    <p class="rltr-intro">One state and Acrobot's three torques. The policy turns three scores, its logits, into probabilities with a softmax; the axes are two of the logits, and the third, for torque +1, stays at 0. Each torque has a fixed score here: −0.5, −0.5 and +1, so torque +1 is the better choice. Pick a starting policy, then compare a plain gradient step at a fixed learning rate with TRPO's step, which is sized by how much the probabilities change. This is a small teaching model, not the recorded run.</p>
+  </header>
+  <div class="rltr-lab-controls">
+    <div class="rltr-chips" role="group" aria-label="Starting policy" data-lab-start></div>
+    <div class="rltr-chips" role="group" aria-label="Learning rate of the plain gradient step" data-lab-lr></div>
+    <div class="rltr-chips" role="group" aria-label="Trust region size" data-lab-delta></div>
+  </div>
+  <div class="rltr-lab-grid">
+    <div class="rltr-panel">
+      <svg class="rltr-chart" viewBox="0 0 560 440" data-lab-plane role="img" aria-label="The two free logits, the trust region around the starting policy, and the two steps"></svg>
+      <p class="rltr-caption">The green ellipse is TRPO's trust region: the logits where its quadratic model of the KL to the starting policy equals the bound. The blue arrow is TRPO's accepted step; faint dots are line-search attempts it rejected. The ochre arrow is the plain gradient step.</p>
+    </div>
+    <div class="rltr-panel rltr-lab-side">
+      <p class="rltr-big" data-lab-headline></p>
+      <p class="rltr-legend-row" data-lab-legend></p>
+      <div class="rltr-pbars" data-lab-bars></div>
+      <dl class="rltr-kv" data-lab-numbers></dl>
+      <p class="rltr-step-copy" data-lab-copy></p>
+    </div>
+  </div>
+  <noscript><p class="rltr-fallback">This lab needs JavaScript. With a learning rate of 1, a plain gradient step changes the uncertain policy (all three torques at 1/3) by a KL of 0.0031 and the confident one (0.9 on torque −1) by only 0.0002. TRPO's step, with a bound of 0.01, changes them by 0.0066 and 0.0075.</p></noscript>
+</section>
