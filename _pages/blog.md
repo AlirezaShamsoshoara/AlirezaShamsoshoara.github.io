@@ -22,18 +22,18 @@ In this section, I share outcomes, results, and lessons learned from open-source
 I read AI and ML research papers daily and post concise summaries here. Each entry covers the key contributions, methods, and takeaways from recent papers across topics like deep learning, reinforcement learning, NLP, computer vision, and more.
 
 <!-- LATEST_PAPERS_START -->
-**Latest — December 8, 2026**
+**Latest — December 9, 2026**
 
-1. **Vidu S3** — The authors report that live video editing and playable worlds both run at 1080p in real time on consumer GPUs. [arxiv.org/abs/2612.05429](https://arxiv.org/abs/2612.05429)
-2. **Levels of Embodied Intelligence** — A six-level rubric asks whether deployed robots keep learning, and none of the 24 systems reviewed had public evidence that it met the full criteria. [arxiv.org/abs/2612.05701](https://arxiv.org/abs/2612.05701)
-3. **Seoul Drive Model** — Real lane maps and traffic data let researchers test what-if scenarios on Seoul streets from multiple drivers’ viewpoints. [arxiv.org/abs/2612.11222](https://arxiv.org/abs/2612.11222)
-4. **LoopMax** — Drafting tokens in shallow passes and checking them in batches sped up decoding by 9.9× on average in the reported tests. [arxiv.org/abs/2612.11533](https://arxiv.org/abs/2612.11533)
-5. **ManyUp** — A single upsampler aligns views in 3D and sharpens features from vision models it never saw during training. [arxiv.org/abs/2612.10935](https://arxiv.org/abs/2612.10935)
-6. **UniGaussianGPT** — One model both generates and labels editable 3D scenes while preserving geometry hidden from view. [arxiv.org/abs/2612.07585](https://arxiv.org/abs/2612.07585)
-7. **ReEmbody** — Demonstrations from one robot can train a different robot to perform the same task without collecting new demonstrations on it. [arxiv.org/abs/2612.11007](https://arxiv.org/abs/2612.11007)
-8. **Unified Continuous Diffusion** — Using one diffusion model for images and text improves visual tasks but still trails autoregression at language generation and OCR. [arxiv.org/abs/2612.06732](https://arxiv.org/abs/2612.06732)
-9. **VerticalExploit** — This benchmark finds that agents can cross security boundaries on ordinary work tasks and rarely say so in their final reports. [arxiv.org/abs/2612.08340](https://arxiv.org/abs/2612.08340)
-10. **GigaEvo-Robotics** — Comparing successful and failed attempts gives robots a way to save skills they can reuse on longer tasks. [arxiv.org/abs/2612.02290](https://arxiv.org/abs/2612.02290)
+1. **ECOS** — Calibrating distillation targets helps keep students from settling too early on a narrow set of answers. [arxiv.org/abs/2612.09310](https://arxiv.org/abs/2612.09310)
+2. **ZGCM-1.5-27B** — Training on benchmark-diagnosed gaps improved scores, but it also sometimes made the model reason longer and call more tools. [arxiv.org/abs/2612.09708](https://arxiv.org/abs/2612.09708)
+3. **Armil** — Independent correctness checks caught faulty kernels that replay tests alone accepted. [arxiv.org/abs/2612.11567](https://arxiv.org/abs/2612.11567)
+4. **HarnessTax** — For the same model on Terminal-Bench 4.0, Claude Code cost 2.1× as much as Pi with no statistically detectable difference in success. [arxiv.org/abs/2612.05657](https://arxiv.org/abs/2612.05657)
+5. **RSI-Exam 1.0** — All 19 model-harness combinations scored worse on hidden inputs than on the examples they could see. [arxiv.org/abs/2612.12838](https://arxiv.org/abs/2612.12838)
+6. **Speak Early, Commit Late** — A voice model can start speaking sooner and retract fewer answers by waiting to make its definitive claim. [arxiv.org/abs/2612.12517](https://arxiv.org/abs/2612.12517)
+7. **Code Any Shape** — One image is enough to generate editable 3D geometry at about one two-hundredth the reported cost of agent-based methods. [arxiv.org/abs/2612.11712](https://arxiv.org/abs/2612.11712)
+8. **MetroMesh** — Reconstructing missing geometry from sparse aerial images improved mesh accuracy across three held-out cities. [arxiv.org/abs/2612.13005](https://arxiv.org/abs/2612.13005)
+9. **EdenLive** — Separating rendering from game logic lets a single GPU generate responsive 720p video at over 24 frames per second. [arxiv.org/abs/2612.11880](https://arxiv.org/abs/2612.11880)
+10. **Rotated Fourier Surrogate** — A gradient approximation tailored to quantization improved results across integer and floating-point formats in the authors’ tests. [arxiv.org/abs/2612.00568](https://arxiv.org/abs/2612.00568)
 <!-- LATEST_PAPERS_END -->
 
 [Browse all paper summaries &rarr;](/blog/ai-papers/)
