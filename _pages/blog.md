@@ -22,18 +22,18 @@ In this section, I share outcomes, results, and lessons learned from open-source
 I read AI and ML research papers daily and post concise summaries here. Each entry covers the key contributions, methods, and takeaways from recent papers across topics like deep learning, reinforcement learning, NLP, computer vision, and more.
 
 <!-- LATEST_PAPERS_START -->
-**Latest — December 10, 2026**
+**Latest — December 11, 2026**
 
-1. **CausalViT** — Fixed-size visual memory lets the encoder process millions of tokens without keeping every past frame. [arxiv.org/abs/2612.11463](https://arxiv.org/abs/2612.11463)
-2. **Coding2Anything** — This survey asks whether generated code meets task requirements and keeps meeting them after revisions. [arxiv.org/abs/2612.11844](https://arxiv.org/abs/2612.11844)
-3. **PsyPhys-Bench** — Vision-language models read some facial cues above chance but struggled to estimate signals measured by contact sensors. [arxiv.org/abs/2612.13820](https://arxiv.org/abs/2612.13820)
-4. **WeMM-Embedding-Omni** — One model embeds text, images, documents, audio, and video, and retrieval improved when it encoded audio and video together. [arxiv.org/abs/2612.15097](https://arxiv.org/abs/2612.15097)
-5. **OpticsLab** — The strongest agent passed only about half of the simulated optics tasks when measurements had to meet strict calibration criteria. [arxiv.org/abs/2612.13082](https://arxiv.org/abs/2612.13082)
-6. **TWMI-Bench** — Giving agents tools helped some models reason across images and made others less accurate. [arxiv.org/abs/2612.13699](https://arxiv.org/abs/2612.13699)
-7. **SAMTok-v2** — The same two-token format grounds objects indicated by points, boxes, or masks with little loss on general visual QA. [arxiv.org/abs/2612.14240](https://arxiv.org/abs/2612.14240)
-8. **Spec2Repo** — The best agent passed tests for 73.2% of individual capabilities but solved only 8.7% of whole-repository tasks. [arxiv.org/abs/2612.13254](https://arxiv.org/abs/2612.13254)
-9. **Kairos3.2** — Quadrupling pretraining data raised the reported few-shot success rate on real robots from 46.4% to 75.0%. [arxiv.org/abs/2612.00978](https://arxiv.org/abs/2612.00978)
-10. **ClickWise** — Having GUI agents check their proposed clicks helped them distinguish visible controls from ones they could actually use. [arxiv.org/abs/2612.11116](https://arxiv.org/abs/2612.11116)
+1. **3D Coding** — A shared taxonomy and benchmark audit for representing 3D content as executable programs. [arxiv.org/abs/2612.17181](https://arxiv.org/abs/2612.17181)
+2. **Object Anchor** — Per-object anchors in the position embedding keep objects looking the same across camera moves and revisits. [arxiv.org/abs/2612.14777](https://arxiv.org/abs/2612.14777)
+3. **Latent Knowledge** — A survey on telling apart what a model knows, what it says, and what a probe merely teaches it. [arxiv.org/abs/2612.17246](https://arxiv.org/abs/2612.17246)
+4. **PyRUA-Coder 1.0** — Annotated code actions replace long reasoning, cutting tokens 18-45x while running a real dual-arm robot zero-shot. [arxiv.org/abs/2612.17172](https://arxiv.org/abs/2612.17172)
+5. **Qwen-SVG** — Text, images, video, and audio are all generated as one renderable code document. [arxiv.org/abs/2612.15631](https://arxiv.org/abs/2612.15631)
+6. **MintZero** — Dropping cross-GPU synchronization lets concurrent LoRA jobs run up to 5.58x faster than FSDP2. [arxiv.org/abs/2612.15016](https://arxiv.org/abs/2612.15016)
+7. **MiDiVLA** — Latent actions mined from Internet video lift real Franka task success from 38.7% to 61.7%. [arxiv.org/abs/2612.16918](https://arxiv.org/abs/2612.16918)
+8. **StruC** — Layered contour flows turn raster images into SVGs that stay editable. [arxiv.org/abs/2612.15910](https://arxiv.org/abs/2612.15910)
+9. **SearchEvo** — Evolving the agent harness, not the weights, beats six external search harnesses at lower cost. [arxiv.org/abs/2612.15230](https://arxiv.org/abs/2612.15230)
+10. **JoyAI-Retail-VL** — A production retail model family whose 27B flagship tops the authors' in-house e-commerce benchmark. [arxiv.org/abs/2612.16321](https://arxiv.org/abs/2612.16321)
 <!-- LATEST_PAPERS_END -->
 
 [Browse all paper summaries &rarr;](/blog/ai-papers/)
