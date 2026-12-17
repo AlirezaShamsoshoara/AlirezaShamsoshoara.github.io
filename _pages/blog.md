@@ -22,18 +22,18 @@ In this section, I share outcomes, results, and lessons learned from open-source
 I read AI and ML research papers daily and post concise summaries here. Each entry covers the key contributions, methods, and takeaways from recent papers across topics like deep learning, reinforcement learning, NLP, computer vision, and more.
 
 <!-- LATEST_PAPERS_START -->
-**Latest — December 16, 2026**
+**Latest — December 17, 2026**
 
-1. **360°-JEPA** — Matching views of the same physical rays improved panoramic segmentation on 15 of 16 vision backbones without adding inference cost. [arxiv.org/abs/2612.22573](https://arxiv.org/abs/2612.22573)
-2. **JiT-World** — A coding agent grows the scene as you explore, while a persistent world state lets objects and characters keep changing off-screen. [arxiv.org/abs/2612.22951](https://arxiv.org/abs/2612.22951)
-3. **AV-DuplexBench** — Real-time assistants struggled to act on visual cues while speaking, especially when they had to decide whether to interrupt. [arxiv.org/abs/2612.11004](https://arxiv.org/abs/2612.11004)
-4. **InnovatorVL-v2** — Training a 9B model to credit visual evidence helped it beat its base model on 21 of 22 evaluated benchmarks. [arxiv.org/abs/2612.21257](https://arxiv.org/abs/2612.21257)
-5. **Sage Evolve** — Keeping new evaluation items out of training lets an evolving test suite keep finding weaknesses after each round of post-training. [arxiv.org/abs/2612.24800](https://arxiv.org/abs/2612.24800)
-6. **TouchCompass** — Robots that used live touch to correct their movements scored 23 points above the strongest baseline on the authors’ real-world tasks. [arxiv.org/abs/2612.13532](https://arxiv.org/abs/2612.13532)
-7. **AI Science Navigator** — The system mines scientific literature for questions where AI might help and gathers evidence that improves model-generated research plans. [arxiv.org/abs/2612.23625](https://arxiv.org/abs/2612.23625)
-8. **SWE-Quant** — The best coding agents solved fewer than 60% of finance tasks, and most failures silently broke quantitative or regression requirements. [arxiv.org/abs/2612.21946](https://arxiv.org/abs/2612.21946)
-9. **Edge-Expert VLA** — Sending one token per extra camera straight to the action model kept the compute increase from one to five cameras to 25%. [arxiv.org/abs/2612.15996](https://arxiv.org/abs/2612.15996)
-10. **Dexterous Manipulation Survey** — The survey argues that learning what to do on contact, not just planning how to move, is becoming the bottleneck for dexterous robots. [arxiv.org/abs/2612.24999](https://arxiv.org/abs/2612.24999)
+1. **Embodied-SafeWorld** — Across 21,600 paired tasks, the benchmark exposed human-safety gaps in all four tested model families. [arxiv.org/abs/2612.21936](https://arxiv.org/abs/2612.21936)
+2. **Attention Misalignment** — Putting the information users needed first improved task completion, but models struggled to predict what users would focus on mid-reply. [arxiv.org/abs/2612.11568](https://arxiv.org/abs/2612.11568)
+3. **PixVerse-Omni** — One model generates and edits video up to 90 seconds at 2K, using about 60% less serving compute than the authors’ full-precision baseline. [arxiv.org/abs/2612.25958](https://arxiv.org/abs/2612.25958)
+4. **StreamDuo** — Learning from captions of earlier events and frames of recent ones helped a single model outperform baselines on two streaming-video benchmarks. [arxiv.org/abs/2612.26075](https://arxiv.org/abs/2612.26075)
+5. **Pull-Push Quantization** — Letting reconstruction loss update every code eliminated two auxiliary losses and improved ImageNet reconstruction. [arxiv.org/abs/2612.21769](https://arxiv.org/abs/2612.21769)
+6. **AuraWorld** — Coding agents refine the examples used to train a video renderer for each code-defined world, improving control and consistency in the authors’ tests. [arxiv.org/abs/2612.26709](https://arxiv.org/abs/2612.26709)
+7. **Cosmos-Latent-Policy** — Reading motion from a video model’s hidden states instead of rendering future frames cut action prediction latency by up to fivefold against the base model. [arxiv.org/abs/2612.23913](https://arxiv.org/abs/2612.23913)
+8. **BOXBOX** — A coding agent that could revise its own tools mid-run achieved a 1.70× software speedup in four hours, versus 1.54× for the strongest baseline. [arxiv.org/abs/2611.09218](https://arxiv.org/abs/2611.09218)
+9. **VideoFoundry** — Letting target-model feedback guide which videos to collect and how to label them beat fixed data pipelines in tests with two video-language models. [arxiv.org/abs/2612.26190](https://arxiv.org/abs/2612.26190)
+10. **Planner Context for VLAs** — Robot policies benefited from training cues about things they could not observe, while longer instructions and visible details offered no consistent gain. [arxiv.org/abs/2612.23105](https://arxiv.org/abs/2612.23105)
 <!-- LATEST_PAPERS_END -->
 
 [Browse all paper summaries &rarr;](/blog/ai-papers/)
