@@ -22,18 +22,18 @@ In this section, I share outcomes, results, and lessons learned from open-source
 I read AI and ML research papers daily and post concise summaries here. Each entry covers the key contributions, methods, and takeaways from recent papers across topics like deep learning, reinforcement learning, NLP, computer vision, and more.
 
 <!-- LATEST_PAPERS_START -->
-**Latest — December 17, 2026**
+**Latest — December 18, 2026**
 
-1. **Embodied-SafeWorld** — Across 21,600 paired tasks, the benchmark exposed human-safety gaps in all four tested model families. [arxiv.org/abs/2612.21936](https://arxiv.org/abs/2612.21936)
-2. **Attention Misalignment** — Putting the information users needed first improved task completion, but models struggled to predict what users would focus on mid-reply. [arxiv.org/abs/2612.11568](https://arxiv.org/abs/2612.11568)
-3. **PixVerse-Omni** — One model generates and edits video up to 90 seconds at 2K, using about 60% less serving compute than the authors’ full-precision baseline. [arxiv.org/abs/2612.25958](https://arxiv.org/abs/2612.25958)
-4. **StreamDuo** — Learning from captions of earlier events and frames of recent ones helped a single model outperform baselines on two streaming-video benchmarks. [arxiv.org/abs/2612.26075](https://arxiv.org/abs/2612.26075)
-5. **Pull-Push Quantization** — Letting reconstruction loss update every code eliminated two auxiliary losses and improved ImageNet reconstruction. [arxiv.org/abs/2612.21769](https://arxiv.org/abs/2612.21769)
-6. **AuraWorld** — Coding agents refine the examples used to train a video renderer for each code-defined world, improving control and consistency in the authors’ tests. [arxiv.org/abs/2612.26709](https://arxiv.org/abs/2612.26709)
-7. **Cosmos-Latent-Policy** — Reading motion from a video model’s hidden states instead of rendering future frames cut action prediction latency by up to fivefold against the base model. [arxiv.org/abs/2612.23913](https://arxiv.org/abs/2612.23913)
-8. **BOXBOX** — A coding agent that could revise its own tools mid-run achieved a 1.70× software speedup in four hours, versus 1.54× for the strongest baseline. [arxiv.org/abs/2611.09218](https://arxiv.org/abs/2611.09218)
-9. **VideoFoundry** — Letting target-model feedback guide which videos to collect and how to label them beat fixed data pipelines in tests with two video-language models. [arxiv.org/abs/2612.26190](https://arxiv.org/abs/2612.26190)
-10. **Planner Context for VLAs** — Robot policies benefited from training cues about things they could not observe, while longer instructions and visible details offered no consistent gain. [arxiv.org/abs/2612.23105](https://arxiv.org/abs/2612.23105)
+1. **AASIST4** — Across 15 public benchmarks, the multilingual deepfake detector reduced pooled equal error rate from 16.3% to 4.05% against the best released detector tested on all 15. [arxiv.org/abs/2612.23279](https://arxiv.org/abs/2612.23279)
+2. **ESPA** — By spreading weights across the memory hierarchy and reusing context, the team ran a 1.6 trillion-parameter model locally on a laptop with a 24 GB GPU. [arxiv.org/abs/2612.29160](https://arxiv.org/abs/2612.29160)
+3. **WorldAtlas** — Good-looking video did not guarantee reliable control: action accuracy fell at longer durations in 18 of the 19 models tested at both lengths. [arxiv.org/abs/2612.29238](https://arxiv.org/abs/2612.29238)
+4. **ARC-AGI-3D** — On the high-level control track for simulated 3D tasks, the best agent solved 45.8% of variants, compared with 88.1% for people. [arxiv.org/abs/2612.28817](https://arxiv.org/abs/2612.28817)
+5. **COOK-E** — People working alone outperformed human–robot teams on average in both simulated and real kitchen tasks. [arxiv.org/abs/2612.27404](https://arxiv.org/abs/2612.27404)
+6. **Recurva** — Feedback that helped systems improve on visible tasks did not carry over to held-out tasks. [arxiv.org/abs/2612.29132](https://arxiv.org/abs/2612.29132)
+7. **PEAR-Go** — Training on short, verifiable robot subtasks cut training costs by over 80% while raising LIBERO success from 73.4% to 76.5%. [arxiv.org/abs/2612.29072](https://arxiv.org/abs/2612.29072)
+8. **SubtleLens** — Learned observation guidelines helped models spot and attribute brief nonverbal cues in conversations, but prioritizing those cues under a tight budget remained hard. [arxiv.org/abs/2612.29005](https://arxiv.org/abs/2612.29005)
+9. **AutoCV-Bench** — Frontier models matched human reference systems on average across 46 vision problems, but their rankings changed when they advised a coding agent rather than solving the problems directly. [arxiv.org/abs/2612.29408](https://arxiv.org/abs/2612.29408)
+10. **RoboForcing** — A streaming model trained on both human and robot interactions beat its 40-step teacher on median PSNR while using just four steps. [arxiv.org/abs/2612.28590](https://arxiv.org/abs/2612.28590)
 <!-- LATEST_PAPERS_END -->
 
 [Browse all paper summaries &rarr;](/blog/ai-papers/)
