@@ -22,18 +22,18 @@ In this section, I share outcomes, results, and lessons learned from open-source
 I read AI and ML research papers daily and post concise summaries here. Each entry covers the key contributions, methods, and takeaways from recent papers across topics like deep learning, reinforcement learning, NLP, computer vision, and more.
 
 <!-- LATEST_PAPERS_START -->
-**Latest — December 18, 2026**
+**Latest — December 19, 2026**
 
-1. **AASIST4** — Across 15 public benchmarks, the multilingual deepfake detector reduced pooled equal error rate from 16.3% to 4.05% against the best released detector tested on all 15. [arxiv.org/abs/2612.23279](https://arxiv.org/abs/2612.23279)
-2. **ESPA** — By spreading weights across the memory hierarchy and reusing context, the team ran a 1.6 trillion-parameter model locally on a laptop with a 24 GB GPU. [arxiv.org/abs/2612.29160](https://arxiv.org/abs/2612.29160)
-3. **WorldAtlas** — Good-looking video did not guarantee reliable control: action accuracy fell at longer durations in 18 of the 19 models tested at both lengths. [arxiv.org/abs/2612.29238](https://arxiv.org/abs/2612.29238)
-4. **ARC-AGI-3D** — On the high-level control track for simulated 3D tasks, the best agent solved 45.8% of variants, compared with 88.1% for people. [arxiv.org/abs/2612.28817](https://arxiv.org/abs/2612.28817)
-5. **COOK-E** — People working alone outperformed human–robot teams on average in both simulated and real kitchen tasks. [arxiv.org/abs/2612.27404](https://arxiv.org/abs/2612.27404)
-6. **Recurva** — Feedback that helped systems improve on visible tasks did not carry over to held-out tasks. [arxiv.org/abs/2612.29132](https://arxiv.org/abs/2612.29132)
-7. **PEAR-Go** — Training on short, verifiable robot subtasks cut training costs by over 80% while raising LIBERO success from 73.4% to 76.5%. [arxiv.org/abs/2612.29072](https://arxiv.org/abs/2612.29072)
-8. **SubtleLens** — Learned observation guidelines helped models spot and attribute brief nonverbal cues in conversations, but prioritizing those cues under a tight budget remained hard. [arxiv.org/abs/2612.29005](https://arxiv.org/abs/2612.29005)
-9. **AutoCV-Bench** — Frontier models matched human reference systems on average across 46 vision problems, but their rankings changed when they advised a coding agent rather than solving the problems directly. [arxiv.org/abs/2612.29408](https://arxiv.org/abs/2612.29408)
-10. **RoboForcing** — A streaming model trained on both human and robot interactions beat its 40-step teacher on median PSNR while using just four steps. [arxiv.org/abs/2612.28590](https://arxiv.org/abs/2612.28590)
+1. **FEAL** — The best scientific agent passed every trial in only 15 of 90 virtual experiment families. [arxiv.org/abs/2612.25628](https://arxiv.org/abs/2612.25628)
+2. **EMCoP** — Sharing only information that helps plan a route cut vehicle-to-vehicle data traffic by up to 73% in simulation. [arxiv.org/abs/2612.29142](https://arxiv.org/abs/2612.29142)
+3. **Depth Pruning** — A prompt-based test predicted how well a pruned model would recover after fine-tuning better than scores based on the initial quality drop. [arxiv.org/abs/2612.29360](https://arxiv.org/abs/2612.29360)
+4. **Cirrus-Search-35B** — The search agent uses its own results to find harder training questions as it improves. [arxiv.org/abs/2612.28290](https://arxiv.org/abs/2612.28290)
+5. **Weir** — Adjusting the search budget under load delivered correct answers on time at up to twice the rate of existing systems. [arxiv.org/abs/2612.28028](https://arxiv.org/abs/2612.28028)
+6. **OctoPhys** — Modeling simultaneous events separately makes generated videos less likely to assign an effect to the wrong object. [arxiv.org/abs/2612.29445](https://arxiv.org/abs/2612.29445)
+7. **CodeVerifier** — A 9B model flagged errors missed by existing tests as often as eight extra tests in the authors’ LiveCodeBench experiment. [arxiv.org/abs/2612.29253](https://arxiv.org/abs/2612.29253)
+8. **Flint** — The strongest tested model solved 98.1% of the simulated physical puzzles, versus a 92.9% average for human testers. [arxiv.org/abs/2612.29393](https://arxiv.org/abs/2612.29393)
+9. **Ageval** — Resuming from saved state let agents finish 75.6% of tasks at a 10% injected request failure rate, versus less than 38% when restarting from scratch. [arxiv.org/abs/2612.28044](https://arxiv.org/abs/2612.28044)
+10. **Unlimited SVG Works** — A model with 0.5B active parameters reconstructs complex images as editable SVG layers rather than flat pictures. [arxiv.org/abs/2612.24780](https://arxiv.org/abs/2612.24780)
 <!-- LATEST_PAPERS_END -->
 
 [Browse all paper summaries &rarr;](/blog/ai-papers/)
