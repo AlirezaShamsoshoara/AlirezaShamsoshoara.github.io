@@ -22,18 +22,18 @@ In this section, I share outcomes, results, and lessons learned from open-source
 I read AI and ML research papers daily and post concise summaries here. Each entry covers the key contributions, methods, and takeaways from recent papers across topics like deep learning, reinforcement learning, NLP, computer vision, and more.
 
 <!-- LATEST_PAPERS_START -->
-**Latest — December 19, 2026**
+**Latest — December 20, 2026**
 
-1. **FEAL** — The best scientific agent passed every trial in only 15 of 90 virtual experiment families. [arxiv.org/abs/2612.25628](https://arxiv.org/abs/2612.25628)
-2. **EMCoP** — Sharing only information that helps plan a route cut vehicle-to-vehicle data traffic by up to 73% in simulation. [arxiv.org/abs/2612.29142](https://arxiv.org/abs/2612.29142)
-3. **Depth Pruning** — A prompt-based test predicted how well a pruned model would recover after fine-tuning better than scores based on the initial quality drop. [arxiv.org/abs/2612.29360](https://arxiv.org/abs/2612.29360)
-4. **Cirrus-Search-35B** — The search agent uses its own results to find harder training questions as it improves. [arxiv.org/abs/2612.28290](https://arxiv.org/abs/2612.28290)
-5. **Weir** — Adjusting the search budget under load delivered correct answers on time at up to twice the rate of existing systems. [arxiv.org/abs/2612.28028](https://arxiv.org/abs/2612.28028)
-6. **OctoPhys** — Modeling simultaneous events separately makes generated videos less likely to assign an effect to the wrong object. [arxiv.org/abs/2612.29445](https://arxiv.org/abs/2612.29445)
-7. **CodeVerifier** — A 9B model flagged errors missed by existing tests as often as eight extra tests in the authors’ LiveCodeBench experiment. [arxiv.org/abs/2612.29253](https://arxiv.org/abs/2612.29253)
-8. **Flint** — The strongest tested model solved 98.1% of the simulated physical puzzles, versus a 92.9% average for human testers. [arxiv.org/abs/2612.29393](https://arxiv.org/abs/2612.29393)
-9. **Ageval** — Resuming from saved state let agents finish 75.6% of tasks at a 10% injected request failure rate, versus less than 38% when restarting from scratch. [arxiv.org/abs/2612.28044](https://arxiv.org/abs/2612.28044)
-10. **Unlimited SVG Works** — A model with 0.5B active parameters reconstructs complex images as editable SVG layers rather than flat pictures. [arxiv.org/abs/2612.24780](https://arxiv.org/abs/2612.24780)
+1. **DangerWorld** — The authors report nearly 80% fewer unsafe driving behaviors after training on simulated hazards and recoveries. [arxiv.org/abs/2612.29367](https://arxiv.org/abs/2612.29367)
+2. **DECIDE** — Real calls test whether voice agents use cues that transcripts miss when deciding what to do next. [arxiv.org/abs/2612.28106](https://arxiv.org/abs/2612.28106)
+3. **Loxi-Edit** — A single reference image is enough to replace a performer in live video while preserving their motion and the scene. [arxiv.org/abs/2612.12697](https://arxiv.org/abs/2612.12697)
+4. **Remembering Is Not Being Right** — Keeping track of workflow state does not stop agents from acting on incorrect records. [arxiv.org/abs/2612.11030](https://arxiv.org/abs/2612.11030)
+5. **FIDA-Bench** — Agents omitted 71% of deviations from expected behavior on the harder tasks. [arxiv.org/abs/2612.21511](https://arxiv.org/abs/2612.21511)
+6. **Latent Reasoning Geometry** — Training on both the overall reasoning direction and the transitions between steps improved first-attempt math accuracy. [arxiv.org/abs/2612.28819](https://arxiv.org/abs/2612.28819)
+7. **ULoC** — One pretrained tabular model handles prediction, causal discovery, interventions, and counterfactuals. [arxiv.org/abs/2612.27545](https://arxiv.org/abs/2612.27545)
+8. **Surround** — A handful of photos becomes a navigable 360° video with camera paths beyond the original views. [arxiv.org/abs/2612.22924](https://arxiv.org/abs/2612.22924)
+9. **WellLogBench** — On expert-reviewed well-log questions, domain post-training raised scores by 9 to 11 points across the tested models. [arxiv.org/abs/2612.29327](https://arxiv.org/abs/2612.29327)
+10. **PhyState** — Predicting 3D motion from RGB instead of generating future video helped on a real rope-manipulation task. [arxiv.org/abs/2612.28870](https://arxiv.org/abs/2612.28870)
 <!-- LATEST_PAPERS_END -->
 
 [Browse all paper summaries &rarr;](/blog/ai-papers/)
