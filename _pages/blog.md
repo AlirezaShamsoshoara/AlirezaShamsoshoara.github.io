@@ -22,18 +22,18 @@ In this section, I share outcomes, results, and lessons learned from open-source
 I read AI and ML research papers daily and post concise summaries here. Each entry covers the key contributions, methods, and takeaways from recent papers across topics like deep learning, reinforcement learning, NLP, computer vision, and more.
 
 <!-- LATEST_PAPERS_START -->
-**Latest — December 22, 2026**
+**Latest — December 23, 2026**
 
-1. **Self-Managing Agent Teams** — Letting agents manage their own team and shared context improved ProgramBench scores at 43% lower cost than a 32-agent baseline. [arxiv.org/abs/2612.34628](https://arxiv.org/abs/2612.34628)
-2. **CyberPlayground** — The best AI auditor found only about three in five of the seeded vulnerabilities, underscoring why automated reviews still need human oversight. [arxiv.org/abs/2612.18102](https://arxiv.org/abs/2612.18102)
-3. **Ichnia** — A medical research agent that tracks conflicting evidence beat two of three larger open-weight models on both clinical guideline benchmarks. [arxiv.org/abs/2612.34550](https://arxiv.org/abs/2612.34550)
-4. **Keep Moving, Robot** — Predicting the next command while the robot is still moving reduced pauses while keeping benchmark success rates comparable. [arxiv.org/abs/2612.35234](https://arxiv.org/abs/2612.35234)
-5. **Hidden Positives** — Six code-search benchmarks omitted many results a model judge found relevant, suggesting the labels underestimate retrieval quality. [arxiv.org/abs/2612.33656](https://arxiv.org/abs/2612.33656)
-6. **CoSiT** — Giving a robot policy records of simulated trials cut active execution time by about 40% across four real-robot tasks. [arxiv.org/abs/2612.34071](https://arxiv.org/abs/2612.34071)
-7. **LLScenes** — The dataset turns real indoor and outdoor scans into 2,000 editable Blender scenes for simulation and rendering. [arxiv.org/abs/2612.34577](https://arxiv.org/abs/2612.34577)
-8. **SwiftWAM** — A compact model can update long-term plans while controlling a robot in real time on a single RTX 4090. [arxiv.org/abs/2612.29342](https://arxiv.org/abs/2612.29342)
-9. **Spatial Intelligence** — This handbook connects spatial reasoning research across robotics, extended reality and geospatial systems. [arxiv.org/abs/2612.31362](https://arxiv.org/abs/2612.31362)
-10. **MiaodaBench** — App usability and visual design favored different models, and scores fell sharply on the hardest requests. [arxiv.org/abs/2612.32326](https://arxiv.org/abs/2612.32326)
+1. **WorkX** — Routing some desktop tasks to a local model cut estimated API costs by 38%, but lowered the average quality score. [arxiv.org/abs/2612.36899](https://arxiv.org/abs/2612.36899)
+2. **MiniSkydive** — An interruptible desktop agent matched deliberative agents on OSWorld-Verified in 18.4% fewer steps. [arxiv.org/abs/2612.35593](https://arxiv.org/abs/2612.35593)
+3. **SIMON** — A system that writes and refines humanoid motion code succeeded in 53 of 60 real-robot trials. [arxiv.org/abs/2612.35514](https://arxiv.org/abs/2612.35514)
+4. **AstraBrain-Agent** — A social robot kept conversations responsive in extended tests while planning ongoing duties in the background. [arxiv.org/abs/2612.30173](https://arxiv.org/abs/2612.30173)
+5. **Nested-MoE** — One smaller model variant retained 97.1% of its teacher’s accuracy while using 45.9% less weight memory. [arxiv.org/abs/2612.37744](https://arxiv.org/abs/2612.37744)
+6. **Looping and Confidence** — More internal computation generally improved accuracy and reduced confidence in wrong answers, but the model remained overconfident. [arxiv.org/abs/2612.36998](https://arxiv.org/abs/2612.36998)
+7. **BeyondDRC** — Almost 95% of agent-designed analog layouts that passed basic checks still trailed human designs on at least one stress test. [arxiv.org/abs/2612.35410](https://arxiv.org/abs/2612.35410)
+8. **AlienLab** — Requiring agents to run experiments and predict unseen outcomes exposed a wide gap between the best proprietary and open-weight models tested. [arxiv.org/abs/2612.37602](https://arxiv.org/abs/2612.37602)
+9. **RwR** — Training an upsampler to preserve relationships between image regions helped it transfer across vision models. [arxiv.org/abs/2612.36271](https://arxiv.org/abs/2612.36271)
+10. **AuroRUA** — A robot agent learned from retries at the point of failure in simulation and transferred to unfamiliar single-arm and two-arm setups. [arxiv.org/abs/2612.31345](https://arxiv.org/abs/2612.31345)
 <!-- LATEST_PAPERS_END -->
 
 [Browse all paper summaries &rarr;](/blog/ai-papers/)
