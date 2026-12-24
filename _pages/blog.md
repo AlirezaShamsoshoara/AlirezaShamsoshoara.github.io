@@ -22,18 +22,18 @@ In this section, I share outcomes, results, and lessons learned from open-source
 I read AI and ML research papers daily and post concise summaries here. Each entry covers the key contributions, methods, and takeaways from recent papers across topics like deep learning, reinforcement learning, NLP, computer vision, and more.
 
 <!-- LATEST_PAPERS_START -->
-**Latest — December 23, 2026**
+**Latest — December 24, 2026**
 
-1. **WorkX** — Routing some desktop tasks to a local model cut estimated API costs by 38%, but lowered the average quality score. [arxiv.org/abs/2612.36899](https://arxiv.org/abs/2612.36899)
-2. **MiniSkydive** — An interruptible desktop agent matched deliberative agents on OSWorld-Verified in 18.4% fewer steps. [arxiv.org/abs/2612.35593](https://arxiv.org/abs/2612.35593)
-3. **SIMON** — A system that writes and refines humanoid motion code succeeded in 53 of 60 real-robot trials. [arxiv.org/abs/2612.35514](https://arxiv.org/abs/2612.35514)
-4. **AstraBrain-Agent** — A social robot kept conversations responsive in extended tests while planning ongoing duties in the background. [arxiv.org/abs/2612.30173](https://arxiv.org/abs/2612.30173)
-5. **Nested-MoE** — One smaller model variant retained 97.1% of its teacher’s accuracy while using 45.9% less weight memory. [arxiv.org/abs/2612.37744](https://arxiv.org/abs/2612.37744)
-6. **Looping and Confidence** — More internal computation generally improved accuracy and reduced confidence in wrong answers, but the model remained overconfident. [arxiv.org/abs/2612.36998](https://arxiv.org/abs/2612.36998)
-7. **BeyondDRC** — Almost 95% of agent-designed analog layouts that passed basic checks still trailed human designs on at least one stress test. [arxiv.org/abs/2612.35410](https://arxiv.org/abs/2612.35410)
-8. **AlienLab** — Requiring agents to run experiments and predict unseen outcomes exposed a wide gap between the best proprietary and open-weight models tested. [arxiv.org/abs/2612.37602](https://arxiv.org/abs/2612.37602)
-9. **RwR** — Training an upsampler to preserve relationships between image regions helped it transfer across vision models. [arxiv.org/abs/2612.36271](https://arxiv.org/abs/2612.36271)
-10. **AuroRUA** — A robot agent learned from retries at the point of failure in simulation and transferred to unfamiliar single-arm and two-arm setups. [arxiv.org/abs/2612.31345](https://arxiv.org/abs/2612.31345)
+1. **WebsiteBench** — Even the best agent passed only 21.8% of interactive workflow tests when rebuilding sites from browser exploration alone. [arxiv.org/abs/2612.39766](https://arxiv.org/abs/2612.39766)
+2. **MemoraX** — An efficiency-tuned memory writer used 52.1% fewer tokens than its quality-tuned counterpart at a cost of 3.13 points on offline QA. [arxiv.org/abs/2612.37536](https://arxiv.org/abs/2612.37536)
+3. **OneFlow** — Parallel denoising lets a robot produce its next action chunk in one pass, with up to a 30× speedup in the authors’ optimized engine. [arxiv.org/abs/2612.37079](https://arxiv.org/abs/2612.37079)
+4. **med-e1** — Reusable clinical plugins improved scores on three medical benchmarks and transferred to other model families. [arxiv.org/abs/2612.35112](https://arxiv.org/abs/2612.35112)
+5. **DiGPro** — Dampening dominant gradient directions reduced forgetting as multimodal models learned new tasks, without storing old task data. [arxiv.org/abs/2612.32044](https://arxiv.org/abs/2612.32044)
+6. **Agent-Venus** — The 6B-active model led the tested baselines on 18 of 20 capability benchmarks, and both variants led the aggregate safety score. [arxiv.org/abs/2612.39625](https://arxiv.org/abs/2612.39625)
+7. **EmbodiGrade** — Unfamiliar object positions and actions were the hardest changes to handle in the lab, and real-world tasks remained difficult. [arxiv.org/abs/2612.34004](https://arxiv.org/abs/2612.34004)
+8. **Touch-AoE** — Four first-person video frames were enough for the model to estimate hand pose, contact, and relative touch response. [arxiv.org/abs/2612.37032](https://arxiv.org/abs/2612.37032)
+9. **WorldRUA** — A zero-shot agent that rehearses actions in a scene model completed eight of 12 real dual-arm trials, versus five for the strongest prior agent tested. [arxiv.org/abs/2612.38306](https://arxiv.org/abs/2612.38306)
+10. **LiveGeneBench** — With references limited to pre-2022 sources, the strongest agent correctly predicted and explained results on 53.8% of the 65 tasks that required both. [arxiv.org/abs/2612.34691](https://arxiv.org/abs/2612.34691)
 <!-- LATEST_PAPERS_END -->
 
 [Browse all paper summaries &rarr;](/blog/ai-papers/)
