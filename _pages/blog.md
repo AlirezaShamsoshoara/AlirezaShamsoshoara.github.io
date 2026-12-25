@@ -22,18 +22,18 @@ In this section, I share outcomes, results, and lessons learned from open-source
 I read AI and ML research papers daily and post concise summaries here. Each entry covers the key contributions, methods, and takeaways from recent papers across topics like deep learning, reinforcement learning, NLP, computer vision, and more.
 
 <!-- LATEST_PAPERS_START -->
-**Latest — December 24, 2026**
+**Latest — December 25, 2026**
 
-1. **WebsiteBench** — Even the best agent passed only 21.8% of interactive workflow tests when rebuilding sites from browser exploration alone. [arxiv.org/abs/2612.39766](https://arxiv.org/abs/2612.39766)
-2. **MemoraX** — An efficiency-tuned memory writer used 52.1% fewer tokens than its quality-tuned counterpart at a cost of 3.13 points on offline QA. [arxiv.org/abs/2612.37536](https://arxiv.org/abs/2612.37536)
-3. **OneFlow** — Parallel denoising lets a robot produce its next action chunk in one pass, with up to a 30× speedup in the authors’ optimized engine. [arxiv.org/abs/2612.37079](https://arxiv.org/abs/2612.37079)
-4. **med-e1** — Reusable clinical plugins improved scores on three medical benchmarks and transferred to other model families. [arxiv.org/abs/2612.35112](https://arxiv.org/abs/2612.35112)
-5. **DiGPro** — Dampening dominant gradient directions reduced forgetting as multimodal models learned new tasks, without storing old task data. [arxiv.org/abs/2612.32044](https://arxiv.org/abs/2612.32044)
-6. **Agent-Venus** — The 6B-active model led the tested baselines on 18 of 20 capability benchmarks, and both variants led the aggregate safety score. [arxiv.org/abs/2612.39625](https://arxiv.org/abs/2612.39625)
-7. **EmbodiGrade** — Unfamiliar object positions and actions were the hardest changes to handle in the lab, and real-world tasks remained difficult. [arxiv.org/abs/2612.34004](https://arxiv.org/abs/2612.34004)
-8. **Touch-AoE** — Four first-person video frames were enough for the model to estimate hand pose, contact, and relative touch response. [arxiv.org/abs/2612.37032](https://arxiv.org/abs/2612.37032)
-9. **WorldRUA** — A zero-shot agent that rehearses actions in a scene model completed eight of 12 real dual-arm trials, versus five for the strongest prior agent tested. [arxiv.org/abs/2612.38306](https://arxiv.org/abs/2612.38306)
-10. **LiveGeneBench** — With references limited to pre-2022 sources, the strongest agent correctly predicted and explained results on 53.8% of the 65 tasks that required both. [arxiv.org/abs/2612.34691](https://arxiv.org/abs/2612.34691)
+1. **3DGameAgentBench** — Nearly half the game builds that passed the final request still broke an earlier requirement. [arxiv.org/abs/2612.41291](https://arxiv.org/abs/2612.41291)
+2. **Organizational AGI** — Adaptive roles and shared rules help agent teams coordinate, but the gains weaken on complex enterprise tasks. [arxiv.org/abs/2612.31967](https://arxiv.org/abs/2612.31967)
+3. **ReSink** — A targeted state reset kept hybrid language models generating stably for up to one million tokens in the reported tests. [arxiv.org/abs/2612.32186](https://arxiv.org/abs/2612.32186)
+4. **Multivac-RSI** — Separating algorithm revision from permission to run experiments lets agents test changes across several domains. [arxiv.org/abs/2612.39353](https://arxiv.org/abs/2612.39353)
+5. **WorldVerse** — One video model generates both individual viewpoints and continuous camera paths through the same scene. [arxiv.org/abs/2612.39578](https://arxiv.org/abs/2612.39578)
+6. **Omni-Agent** — Rechecking the input when two solutions disagree improved answer accuracy by 8.8 points over a tools-only agent across ten models. [arxiv.org/abs/2612.35524](https://arxiv.org/abs/2612.35524)
+7. **RSI-Galaxy** — Task-specific agent setups produced successful training traces for roughly 80% of the pool, versus 48% for a fixed setup. [arxiv.org/abs/2612.41368](https://arxiv.org/abs/2612.41368)
+8. **LLaVA-OneVision-2.5** — Processing video while answering cut peak frame delay from 25 seconds to under 200 milliseconds in a one-frame-per-second test. [arxiv.org/abs/2612.38897](https://arxiv.org/abs/2612.38897)
+9. **RSIBench** — Agents that improved their own setups did not always carry those gains over to unseen tasks. [arxiv.org/abs/2612.41450](https://arxiv.org/abs/2612.41450)
+10. **PixRenderer** — Removing the autoencoder at inference roughly doubled streaming render speed at comparable quality on one GPU. [arxiv.org/abs/2612.41443](https://arxiv.org/abs/2612.41443)
 <!-- LATEST_PAPERS_END -->
 
 [Browse all paper summaries &rarr;](/blog/ai-papers/)
