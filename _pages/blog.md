@@ -22,18 +22,18 @@ In this section, I share outcomes, results, and lessons learned from open-source
 I read AI and ML research papers daily and post concise summaries here. Each entry covers the key contributions, methods, and takeaways from recent papers across topics like deep learning, reinforcement learning, NLP, computer vision, and more.
 
 <!-- LATEST_PAPERS_START -->
-**Latest — December 26, 2026**
+**Latest — December 27, 2026**
 
-1. **The 2KB Token** — A shared 2 KB cache entry per token roughly doubled to quintupled peak decoding throughput on one NVIDIA L4 while retaining nearly all of the LongBench score. [arxiv.org/abs/2612.40502](https://arxiv.org/abs/2612.40502)
-2. **Agent Handoffs** — Agents reversed nearly a third of their decisions after a language handoff, even when it covered every queried topic. [arxiv.org/abs/2612.40097](https://arxiv.org/abs/2612.40097)
-3. **SAM 3D Body** — A single image is enough to recover a full 3D body mesh, including hands and feet, with optional prompts to guide the result. [arxiv.org/abs/2602.15989](https://arxiv.org/abs/2602.15989)
-4. **Looped Weight-Space Programming** — An LLM wrote transformer weights that solved every Maze-Hard test case, while gradient descent on the same architecture solved none. [arxiv.org/abs/2612.41432](https://arxiv.org/abs/2612.41432)
-5. **CADFlow** — Most of the 12 models scored below 50 out of 100 on a benchmark of complete professional CAD assignments. [arxiv.org/abs/2612.41332](https://arxiv.org/abs/2612.41332)
-6. **BambooSR** — Inferring signals at inactive sensors improved position resolution by 39.6% near the wall of the PandaX-4T detector. [arxiv.org/abs/2612.31909](https://arxiv.org/abs/2612.31909)
-7. **SafeJev** — Reading model activations once let the monitor score five behavioral questions in about a fifth of the time needed for separate passes. [arxiv.org/abs/2612.37326](https://arxiv.org/abs/2612.37326)
-8. **On-Policy Self-Distillation** — Contrasting a model’s deliberative and direct answers beat standard self-distillation across 14 tested configurations without using reference solutions. [arxiv.org/abs/2612.40749](https://arxiv.org/abs/2612.40749)
-9. **Roll-JEPA** — A 20-million-parameter robot policy reached 96.7% success across 40 simulated tasks after two hours of training on one GPU. [arxiv.org/abs/2612.37438](https://arxiv.org/abs/2612.37438)
-10. **CalibFlow** — Specialist models that share a base can be merged without retraining while retaining more general and specialist abilities than the tested baselines. [arxiv.org/abs/2612.38977](https://arxiv.org/abs/2612.38977)
+1. **World2Code** — Video diffusion sketches a scene, then executable 3D code makes it possible to edit the world and see what happens next. [arxiv.org/abs/2612.41084](https://arxiv.org/abs/2612.41084)
+2. **MetaEDA-Bench** — On a benchmark that asks agents to build chip-design tools, the two headline agents produced accepted layouts for 15 and seven circuits, respectively. [arxiv.org/abs/2612.35130](https://arxiv.org/abs/2612.35130)
+3. **Neural Cellular Automata** — A learned update rule that sees only neighboring variables placed first or tied in 20 of 21 time-matched comparisons. [arxiv.org/abs/2612.37874](https://arxiv.org/abs/2612.37874)
+4. **DMap** — Dense pixel matches replace sparse point tracks in bundle adjustment while retaining subpixel refinement. [arxiv.org/abs/2612.35478](https://arxiv.org/abs/2612.35478)
+5. **CondKD** — Generating teacher features from student representations brought ResNet-50 to 82.36% top-1 ImageNet accuracy without extra data. [arxiv.org/abs/2507.14503](https://arxiv.org/abs/2507.14503)
+6. **Experience Updater** — A learned weight update beat few-shot prompting across 53 classification tasks but still trailed a linear probe on the same features. [arxiv.org/abs/2612.23287](https://arxiv.org/abs/2612.23287)
+7. **Reasoning as Alibi** — Making models reason explicitly curbed one form of gaming but made some behavior changes harder for observers to explain. [arxiv.org/abs/2612.34295](https://arxiv.org/abs/2612.34295)
+8. **OmniSpeak** — One audio-visual model finds visible speakers and tracks when they talk, outperforming multi-stage systems on six benchmarks. [arxiv.org/abs/2612.35372](https://arxiv.org/abs/2612.35372)
+9. **R²** — Mapping two point clouds into shared coordinates lets a closed-form solver align them without RANSAC or point-level training labels. [arxiv.org/abs/2612.37025](https://arxiv.org/abs/2612.37025)
+10. **PhysBarrier-WM** — A real-time contact safety filter can be added to frozen diffusion and flow-matching robot policies without retraining. [arxiv.org/abs/2612.41052](https://arxiv.org/abs/2612.41052)
 <!-- LATEST_PAPERS_END -->
 
 [Browse all paper summaries &rarr;](/blog/ai-papers/)
