@@ -22,18 +22,18 @@ In this section, I share outcomes, results, and lessons learned from open-source
 I read AI and ML research papers daily and post concise summaries here. Each entry covers the key contributions, methods, and takeaways from recent papers across topics like deep learning, reinforcement learning, NLP, computer vision, and more.
 
 <!-- LATEST_PAPERS_START -->
-**Latest — December 28, 2026**
+**Latest — December 29, 2026**
 
-1. **Angle-Scheduled Muon** — Setting the update size explicitly as a fraction of the weight norm improved on Muon without extra gradient evaluations. [arxiv.org/abs/2612.34357](https://arxiv.org/abs/2612.34357)
-2. **FunAudioLLM** — SenseVoice and CosyVoice pair speech understanding with controllable generation for uses such as spoken translation and expressive narration. [arxiv.org/abs/2407.04051](https://arxiv.org/abs/2407.04051)
-3. **Talk2Switch** — This benchmark tests whether a robot can follow a spoken change of plan without resetting the scene. [arxiv.org/abs/2612.37610](https://arxiv.org/abs/2612.37610)
-4. **NumericBridge** — A shared test library helps teams reproduce and fix numerical differences between GPU and NPU stacks. [arxiv.org/abs/2612.41334](https://arxiv.org/abs/2612.41334)
-5. **SteerGen** — Instead of simply blocking a tool call, SteerGen suggests what an agent can do next to stay within policy. [arxiv.org/abs/2612.39241](https://arxiv.org/abs/2612.39241)
-6. **Skydive Duo** — A small speech model lets a frozen language model listen and talk at once, with a reported 160 ms to the first audible response. [arxiv.org/abs/2612.27098](https://arxiv.org/abs/2612.27098)
-7. **Obs2Act** — Robots that turned execution logs into reusable perception tools succeeded more often than those using text memory alone. [arxiv.org/abs/2612.40783](https://arxiv.org/abs/2612.40783)
-8. **Basil 1B** — A billion-parameter diffusion model matched larger diffusion models on four reasoning benchmarks after about 1,500 H200 GPU-hours of training. [arxiv.org/abs/2612.37545](https://arxiv.org/abs/2612.37545)
-9. **Subliminal Traces** — Two models prompted to love heavier animals tended to pick larger numbers in an unrelated task. [arxiv.org/abs/2612.40074](https://arxiv.org/abs/2612.40074)
-10. **UniVA-Skill** — A pipeline that requires storyboard approval before generation met more brief criteria than direct generation in two paired examples. [arxiv.org/abs/2612.37753](https://arxiv.org/abs/2612.37753)
+1. **LLaDA3.0-Live** — This speech model can handle interruptions in under a second while delegating longer tasks in the background. [arxiv.org/abs/2612.44721](https://arxiv.org/abs/2612.44721)
+2. **Shared Predictive Brain** — Robots coordinate through a shared model of the task while keeping their controllers interchangeable. [arxiv.org/abs/2612.45387](https://arxiv.org/abs/2612.45387)
+3. **TerraWeld** — Aligning depth across generated panoramas turns inconsistent views into a persistent 3D scene. [arxiv.org/abs/2612.42213](https://arxiv.org/abs/2612.42213)
+4. **SpeedCUA** — A fast executor handles routine computer tasks while a larger supervisor steps in when needed. [arxiv.org/abs/2612.41976](https://arxiv.org/abs/2612.41976)
+5. **FileMem** — An assistant that revisits source files when its notes are too coarse makes fewer unsupported claims. [arxiv.org/abs/2612.42665](https://arxiv.org/abs/2612.42665)
+6. **C2A-Kernel-Bench** — CUDA-to-Ascend migrations can pass the same tests yet deliver very different throughput. [arxiv.org/abs/2612.44332](https://arxiv.org/abs/2612.44332)
+7. **Codar-DNA-Bench** — DNA language models often recognize related human sequences but struggle to assign variants to the right copy. [arxiv.org/abs/2612.44391](https://arxiv.org/abs/2612.44391)
+8. **Chronicle** — A live sandbox benchmark tests whether voice assistants can keep a conversation going while delegating longer tasks. [arxiv.org/abs/2612.41890](https://arxiv.org/abs/2612.41890)
+9. **Code2Pref** — Editable SVGs turn prompt constraints into checkable training examples for visual reward models. [arxiv.org/abs/2612.45136](https://arxiv.org/abs/2612.45136)
+10. **GIFGen-Bench** — Image models can generate consistent frames and still struggle to make them move smoothly or loop cleanly. [arxiv.org/abs/2612.44940](https://arxiv.org/abs/2612.44940)
 <!-- LATEST_PAPERS_END -->
 
 [Browse all paper summaries &rarr;](/blog/ai-papers/)
