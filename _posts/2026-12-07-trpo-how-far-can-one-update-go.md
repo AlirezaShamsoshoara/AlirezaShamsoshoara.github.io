@@ -36,6 +36,9 @@ footer_part_label: "Part 04 of RL From Zero"
 previous_part:
   url: /blog/rl-from-zero/a3c/
   title: "A3C: from scoring actions to choosing them"
+next_part:
+  url: /blog/rl-from-zero/ppo/
+  title: "PPO: can a simple clip do a trust region's job?"
 next_teaser: "Next: what if a simple clip could do the trust region's job?"
 ---
 

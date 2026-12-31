@@ -1,0 +1,591 @@
+{
+ "what": "Figure 2 of the PPO post: update 1 of the recorded run phase by phase, its four passes animated step by step, then update 119.",
+ "interpretation": "Two of the 123 recorded updates. Every value comes from the training run; the scatter shows 600 randomly drawn samples of each update.",
+ "frames": 75,
+ "duration_ms": 45760,
+ "capture": {
+  "device_scale_factor": 2,
+  "viewport_css_px": [
+   1280,
+   1000
+  ],
+  "frame_px": [
+   2072,
+   1948
+  ]
+ },
+ "gif": {
+  "path": "assets/media/rl/ppo/ppo-update.gif",
+  "bytes": 9302293,
+  "sha256": "716475819d1dc4aae5e520adc3134f8057bdea9f01c1cea878ff7a650eece855",
+  "size": [
+   1036,
+   974
+  ],
+  "scale_from_capture": 0.5
+ },
+ "webm": {
+  "path": "assets/media/rl/ppo/ppo-update.webm",
+  "bytes": 4556771,
+  "sha256": "f242fed4489f1545dbbd53534234862b924d835402979dbb2377bd40aad07bb0",
+  "codec": "vp9",
+  "size": [
+   2072,
+   1948
+  ],
+  "pix_fmt": "yuv420p",
+  "color_range": "tv",
+  "color_space": "bt709",
+  "duration_s": 45.76
+ },
+ "mp4": {
+  "path": "assets/media/rl/ppo/ppo-update.mp4",
+  "bytes": 3669305,
+  "sha256": "8907557691222c54351ec04b5522ead9b37e75ae01a9f2da7fdd80fde57ed5d1",
+  "codec": "h264",
+  "size": [
+   2072,
+   1948
+  ],
+  "pix_fmt": "yuv420p",
+  "color_range": "tv",
+  "color_space": "bt709",
+  "duration_s": 45.76
+ },
+ "poster": {
+  "path": "assets/media/rl/ppo/ppo-update.png",
+  "bytes": 431545,
+  "sha256": "8c92eb4d2487eb49a88236aefbf06b6822f0ccfa4a12faad99802ffdd274c25b",
+  "size": [
+   2072,
+   1948
+  ]
+ },
+ "schedule": [
+  {
+   "update": 1,
+   "phase": 1,
+   "frame": null,
+   "hold_ms": 4400,
+   "note": "Update 1 of 123, recorded: the rollout"
+  },
+  {
+   "update": 1,
+   "phase": 2,
+   "frame": null,
+   "hold_ms": 6000,
+   "note": "Update 1: advantages"
+  },
+  {
+   "update": 1,
+   "phase": 3,
+   "frame": null,
+   "hold_ms": 6000,
+   "note": "The clip"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 0,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 1,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 2,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 3,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 4,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 5,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 6,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 7,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 8,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 9,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 10,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 11,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 12,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 13,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 14,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 15,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 16,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 17,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 18,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 19,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 20,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 21,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 22,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 23,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 24,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 25,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 26,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 27,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 28,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 29,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 30,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 31,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 32,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 33,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 34,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 35,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 36,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 37,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 38,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 39,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 40,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 41,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 42,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 43,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 44,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 45,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 46,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 47,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 48,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 49,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 50,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 51,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 52,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 53,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 54,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 55,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 56,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 57,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 58,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 59,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 60,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 61,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 62,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 63,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 64,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 65,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 66,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 67,
+   "hold_ms": 120,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 4,
+   "frame": 68,
+   "hold_ms": 2400,
+   "note": "Update 1: four passes over the same batch"
+  },
+  {
+   "update": 1,
+   "phase": 5,
+   "frame": null,
+   "hold_ms": 6000,
+   "note": "Update 1: the critic"
+  },
+  {
+   "update": 1,
+   "phase": 6,
+   "frame": null,
+   "hold_ms": 6400,
+   "note": "Update 1: what changed"
+  },
+  {
+   "update": 119,
+   "phase": 6,
+   "frame": null,
+   "hold_ms": 6400,
+   "note": "Update 119: a quarter of the samples ended outside the band"
+  }
+ ]
+}

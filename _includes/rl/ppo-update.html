@@ -1,0 +1,29 @@
+<section class="rlpp-figure rlpp-update" id="ppo-update" data-ppo-update data-src="{{ '/assets/media/rl/ppo/ppo-update-steps.json' | relative_url }}" aria-labelledby="ppo-update-title">
+  <header class="rlpp-head">
+    <p class="rlpp-eyebrow">Figure 2 · One recorded update, pass by pass</p>
+    <h3 id="ppo-update-title">From 2,048 steps of experience to 128 clipped gradient steps</h3>
+    <p class="rlpp-intro">Each button is a real update from the training run: the first, one from the middle, and update 119, picked as the late update with the most samples outside the band. Step through its phases: the rollout, the advantages, the clip, the four passes, the critic and what changed. Play animates the four passes.</p>
+  </header>
+  <div class="rlpp-chips" role="group" aria-label="Recorded update" data-update-chips></div>
+  <ol class="rlpp-phases" data-phases></ol>
+  <div class="rlpp-update-grid">
+    <div class="rlpp-panel">
+      <div class="rlpp-scene-wrap"><div class="rlpp-scene" data-scene><svg viewBox="-270 -125 540 175" role="img" aria-label="CartPole at the first episode end in this rollout"></svg></div></div>
+      <div class="rlpp-strip" data-strip><svg viewBox="0 0 600 150" role="img" aria-label="The pole angle over the rollout, with episode ends"></svg></div>
+      <p class="rlpp-caption" data-strip-caption></p>
+    </div>
+    <div class="rlpp-panel">
+      <p class="rlpp-step-title rlpp-big" data-step-title></p>
+      <p class="rlpp-step-copy" data-step-copy></p>
+      <div class="rlpp-numbers" data-numbers></div>
+      <svg class="rlpp-chart" viewBox="0 0 520 280" data-phase-chart role="img" aria-label="Chart for this phase"></svg>
+      <p class="rlpp-export-note" data-export-note hidden></p>
+    </div>
+  </div>
+  <div class="rlpp-controls">
+    <button type="button" data-action="prev">Previous phase</button>
+    <button type="button" data-action="next">Next phase</button>
+    <button type="button" data-action="play">Play this update</button>
+  </div>
+  <noscript><p class="rlpp-fallback">This figure needs JavaScript. In update 1 of the recorded run, the clip switched off 0.8% of the samples in the first pass and 10.0%, 8.0% and 5.7% in the next three; the KL to the collecting policy ended at 0.0086. At the end, 261 of the 2,048 samples had ratios outside the band from 0.8 to 1.2.</p></noscript>
+</section>

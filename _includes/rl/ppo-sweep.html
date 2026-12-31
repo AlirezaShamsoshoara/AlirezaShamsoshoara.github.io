@@ -1,0 +1,23 @@
+<section class="rlpp-figure rlpp-sweep" id="ppo-sweep" data-ppo-sweep data-src="{{ '/assets/media/rl/ppo/ppo-sweep.json' | relative_url }}" aria-labelledby="ppo-sweep-title">
+  <header class="rlpp-head">
+    <p class="rlpp-eyebrow">Figure 4 · Turn the clip off</p>
+    <h3 id="ppo-sweep-title">The same recipe, with and without the clip</h3>
+    <p class="rlpp-intro">Four settings, the clip on (ε = 0.2) or off, with 4 or 10 passes per update, each trained with seeds 42, 0 and 1. In this code, off also removes the critic's clip; everything else, the gradient-norm clip included, is unchanged. Pick a run to fly its final policy, greedy, from the first held-out start.</p>
+  </header>
+  <div class="rlpp-sweep-grid">
+    <div class="rlpp-panel">
+      <p class="rlpp-legend-row" data-sweep-legend></p>
+      <svg class="rlpp-chart" viewBox="0 0 640 260" data-sweep-chart role="img" aria-label="Training returns for the four settings and three seeds"></svg>
+      <svg class="rlpp-chart" viewBox="0 0 640 220" data-sweep-kl role="img" aria-label="The KL of every update for the four settings, on a log scale"></svg>
+    </div>
+    <div class="rlpp-panel rlpp-sweep-side">
+      <div class="rlpp-chips" role="group" aria-label="Setting" data-sweep-configs></div>
+      <div class="rlpp-chips" role="group" aria-label="Seed" data-sweep-seeds></div>
+      <div class="rlpp-scene-wrap"><div class="rlpp-scene" data-sweep-scene><svg viewBox="-270 -125 540 175" role="img" aria-label="The selected run's final policy on the first held-out start"></svg></div></div>
+      <p class="rlpp-big" data-sweep-outcome></p>
+      <p class="rlpp-export-note" data-export-note hidden></p>
+    </div>
+  </div>
+  <div class="rlpp-table-wrap" data-sweep-table></div>
+  <noscript><p class="rlpp-fallback">This figure needs JavaScript. With the clip, the median update ended 0.0033 to 0.0037 from its collecting policy, and every final greedy policy balanced in at least 99 of 100 held-out episodes. Without it, the median update moved the policy by a KL of 0.19 to 0.59; one final greedy policy balanced in all 100 episodes, and the other five averaged between 12.8 and 396.7.</p></noscript>
+</section>
