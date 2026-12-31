@@ -22,6 +22,7 @@ CARDS = [
     ('assets/media/rl/dqn/mountaincar-dqn.gif', 'assets/media/rl/dqn/dqn-card.png', 'exact'),
     ('assets/media/rl/a3c/lunarlander-a3c.gif', 'assets/media/rl/a3c/a3c-card.png', 'below-banner'),
     ('assets/media/rl/trpo/acrobot-trpo.gif', 'assets/media/rl/trpo/trpo-card.png', 'crop-to-content'),
+    ('assets/media/rl/ppo/cartpole-ppo.gif', 'assets/media/rl/ppo/ppo-card.png', 'exact'),
 ]
 
 
